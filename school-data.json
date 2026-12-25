@@ -565,8 +565,12 @@
           "English": 86,
           "Urdu": 82,
           "Mathematics": 79,
-          "Science": 84,
+          "Physics": 84,
           "Computer": 90
+          "Bilogy": 60
+          "Chemistry": 58
+          "Islamiat": 50
+          "Tarjum tul Quran": 50
         },
         "total": 421,
         "max": 500,
