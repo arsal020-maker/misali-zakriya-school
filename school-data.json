@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-25T15:55:00Z",
+  "school": {
+    "schoolName": "MISALI ZAKRIYA SCIENCE SECONDARY SCHOOL GUJAR KHAN",
+    "tagline": "العلم نور · Al-Ilm Noor",
+    "city": "Gujar Khan, Rawalpindi",
+    "phone": "0301-6957001",
+    "session": "2026–27",
+    "officeHours": "Mon–Sat, 08:00 AM – 01:30 PM"
+  },
+  "notices": [
+    {
+      "id": "n1",
+      "title": "Winter Vacation Announcement",
+      "audience": "All",
+      "priority": "Important",
+      "date": "2026-12-25",
+      "pinned": true,
+      "body": "School will remain closed for winter holidays from 26 December 2026 to 4 January 2027. Classes will resume on Monday, 5 January 2027 at 08:30 AM. For queries contact office: 0301-6957001."
+    },
+    {
+      "id": "n2",
+      "title": "Parent–Teacher Meeting (PTM)",
+      "audience": "Parents",
+      "priority": "Normal",
+      "date": "2026-12-23",
+      "pinned": true,
+      "body": "Mid Term result cards will be discussed during the PTM on Saturday, 10 January 2027 from 09:00 AM to 01:00 PM at the school campus in Gujar Khan."
+    },
+    {
+      "id": "n3",
+      "title": "December Fee Reminder",
+      "audience": "Parents",
+      "priority": "Urgent",
+      "date": "2026-12-22",
+      "pinned": false,
+      "body": "Parents are kindly requested to submit December 2026 tuition dues at the school office. Thank you for your cooperation."
+    },
+    {
+      "id": "n4",
+      "title": "Staff Meeting Notice",
+      "audience": "Teachers",
+      "priority": "Normal",
+      "date": "2026-12-21",
+      "pinned": false,
+      "body": "All teaching staff are requested to submit January syllabus plans before reopening day."
+    }
+  ],
+  "timetable": {
+    "Grade 10": {
+      "Mon": {
+        "1": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "2": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "3": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "4": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "5": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "6": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        }
+      },
+      "Tue": {
+        "1": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "2": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "3": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "4": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "5": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "6": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        }
+      },
+      "Wed": {
+        "1": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "2": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "3": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "4": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "5": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "6": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        }
+      },
+      "Thu": {
+        "1": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "2": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "3": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "4": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "5": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "6": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        }
+      },
+      "Fri": {
+        "1": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "2": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "3": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "4": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "5": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "6": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        }
+      },
+      "Sat": {
+        "1": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "2": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "3": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "4": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "5": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "6": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        }
+      }
+    },
+    "Grade 9": {
+      "Mon": {
+        "1": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "2": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "3": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "4": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "5": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "6": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        }
+      },
+      "Tue": {
+        "1": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "2": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "3": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "4": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "5": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "6": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        }
+      },
+      "Wed": {
+        "1": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "2": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "3": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "4": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "5": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "6": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        }
+      },
+      "Thu": {
+        "1": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "2": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "3": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "4": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "5": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "6": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        }
+      },
+      "Fri": {
+        "1": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "2": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "3": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "4": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "5": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "6": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        }
+      },
+      "Sat": {
+        "1": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "2": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "3": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "4": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "5": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "6": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        }
+      }
+    },
+    "Grade 8": {
+      "Mon": {
+        "1": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "2": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "3": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "4": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "5": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "6": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        }
+      },
+      "Tue": {
+        "1": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "2": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "3": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "4": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "5": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "6": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        }
+      },
+      "Wed": {
+        "1": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "2": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "3": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "4": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "5": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "6": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        }
+      },
+      "Thu": {
+        "1": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "2": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "3": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "4": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "5": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "6": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        }
+      },
+      "Fri": {
+        "1": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "2": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "3": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "4": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "5": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "6": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        }
+      },
+      "Sat": {
+        "1": {
+          "subject": "English",
+          "teacher": "Ms. Sadia Rehman"
+        },
+        "2": {
+          "subject": "Science",
+          "teacher": "Mr. Irfan Khalid"
+        },
+        "3": {
+          "subject": "Urdu",
+          "teacher": "Ms. Bushra Zahid"
+        },
+        "4": {
+          "subject": "Computer",
+          "teacher": "Mr. Danish Qadir"
+        },
+        "5": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        },
+        "6": {
+          "subject": "Mathematics",
+          "teacher": "Mr. Waqas Ahmad"
+        }
+      }
+    }
+  },
+  "results": {
+    "Mid Term": {
+      "MZ-101": {
+        "rollNo": "MZ-101",
+        "name": "Ayesha Khan",
+        "className": "Grade 10",
+        "marks": {
+          "English": 92,
+          "Urdu": 88,
+          "Mathematics": 96,
+          "Science": 91,
+          "Computer": 95
+        },
+        "total": 462,
+        "max": 500,
+        "pct": 92,
+        "grade": "A+"
+      },
+      "MZ-102": {
+        "rollNo": "MZ-102",
+        "name": "Hamza Ali",
+        "className": "Grade 10",
+        "marks": {
+          "English": 78,
+          "Urdu": 75,
+          "Mathematics": 84,
+          "Science": 80,
+          "Computer": 86
+        },
+        "total": 403,
+        "max": 500,
+        "pct": 81,
+        "grade": "A"
+      },
+      "MZ-201": {
+        "rollNo": "MZ-201",
+        "name": "Zainab Malik",
+        "className": "Grade 9",
+        "marks": {
+          "English": 86,
+          "Urdu": 82,
+          "Mathematics": 79,
+          "Science": 84,
+          "Computer": 90
+        },
+        "total": 421,
+        "max": 500,
+        "pct": 84,
+        "grade": "A"
+      }
+    },
+    "First Term": {},
+    "Final Term": {}
+  }
+}

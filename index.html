@@ -1,0 +1,2127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>MISALI ZAKRIYA SCIENCE SECONDARY SCHOOL GUJAR KHAN</title>
+  
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0277bd" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <style>
+    
+:root {
+  --background: #f4f7fb;
+  --content: #eef3f9;
+  --card: #ffffff;
+  --sidebar: #ffffff;
+  --border: #d7e2ef;
+  --card-border: #e6eef7;
+  --foreground: #0f172a;
+  --muted-foreground: #52627a;
+  --placeholder: #8a99ad;
+  --primary: #0277bd;
+  --primary-foreground: #ffffff;
+  --secondary: #e8f1f8;
+  --secondary-foreground: #0f172a;
+  --link: #0277bd;
+  --success: #0d9488;
+  --warning: #d97706;
+  --error: #dc2626;
+  --chart-1: #0284c7;
+  --chart-2: #0ea5e9;
+  --shield-red: #d32f2f;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0b1220;
+    --content: #111b2e;
+    --card: #142038;
+    --sidebar: #0f1a2e;
+    --border: #243554;
+    --card-border: #1d2d49;
+    --foreground: #f1f5f9;
+    --muted-foreground: #9db0cc;
+    --placeholder: #6e82a0;
+    --primary: #29b6f6;
+    --primary-foreground: #062235;
+    --secondary: #1b2a47;
+    --secondary-foreground: #f1f5f9;
+    --link: #38bdf8;
+    --success: #2dd4bf;
+    --warning: #fbbf24;
+    --error: #f87171;
+    --chart-1: #38bdf8;
+    --chart-2: #0ea5e9;
+    --shield-red: #f87171;
+  }
+}
+
+.flex { display: flex; }
+.inline-flex { display: inline-flex; }
+.grid { display: grid; }
+.hidden { display: none; }
+.block { display: block; }
+.flex-col { flex-direction: column; }
+.flex-wrap { flex-wrap: wrap; }
+.flex-1 { flex: 1 1 0%; }
+.shrink-0 { flex-shrink: 0; }
+.items-center { align-items: center; }
+.items-start { align-items: flex-start; }
+.items-baseline { align-items: baseline; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.justify-end { justify-content: flex-end; }
+.gap-1 { gap: 0.25rem; }
+.gap-1\.5 { gap: 0.375rem; }
+.gap-2 { gap: 0.5rem; }
+.gap-2\.5 { gap: 0.625rem; }
+.gap-3 { gap: 0.75rem; }
+.gap-4 { gap: 1rem; }
+.gap-5 { gap: 1.25rem; }
+.space-y-1 > * + * { margin-top: 0.25rem; }
+.space-y-1\.5 > * + * { margin-top: 0.375rem; }
+.space-y-2 > * + * { margin-top: 0.5rem; }
+.space-y-2\.5 > * + * { margin-top: 0.625rem; }
+.space-y-3 > * + * { margin-top: 0.75rem; }
+.space-y-3\.5 > * + * { margin-top: 0.875rem; }
+.space-y-4 > * + * { margin-top: 1rem; }
+.space-y-5 > * + * { margin-top: 1.25rem; }
+.w-full { width: 100%; }
+.w-auto { width: auto; }
+.w-60 { width: 15.5rem; }
+.w-16 { width: 4rem; }
+.w-12 { width: 3rem; }
+.w-10 { width: 2.5rem; }
+.w-9 { width: 2.25rem; }
+.h-12 { height: 3rem; }
+.h-10 { height: 2.5rem; }
+.h-9 { height: 2.25rem; }
+.h-2 { height: 0.5rem; }
+.h-2\.5 { height: 0.625rem; }
+.h-full { height: 100%; }
+.h-auto { height: auto; }
+.min-h-screen { min-height: 100vh; }
+.min-w-0 { min-width: 0; }
+.min-w-\[420px\] { min-width: 420px; }
+.max-w-7xl { max-width: 80rem; }
+.max-w-4xl { max-width: 56rem; }
+.max-w-2xl { max-width: 42rem; }
+.max-w-xl { max-width: 36rem; }
+.max-w-lg { max-width: 32rem; }
+.max-w-md { max-width: 28rem; }
+.max-w-sm { max-width: 24rem; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.mt-0\.5 { margin-top: 0.125rem; }
+.mt-1 { margin-top: 0.25rem; }
+.mt-1\.5 { margin-top: 0.375rem; }
+.mt-2 { margin-top: 0.5rem; }
+.mt-2\.5 { margin-top: 0.625rem; }
+.mt-3 { margin-top: 0.75rem; }
+.mb-1 { margin-bottom: 0.25rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-3 { margin-bottom: 0.75rem; }
+.p-2 { padding: 0.5rem; }
+.p-2\.5 { padding: 0.625rem; }
+.p-3 { padding: 0.75rem; }
+.p-3\.5 { padding: 0.875rem; }
+.p-4 { padding: 1rem; }
+.p-5 { padding: 1.25rem; }
+.p-6 { padding: 1.5rem; }
+.p-8 { padding: 2rem; }
+.px-1\.5 { padding-left: 0.375rem; padding-right: 0.375rem; }
+.px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+.px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+.px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+.py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+.py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+.py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+.py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.py-3\.5 { padding-top: 0.875rem; padding-bottom: 0.875rem; }
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+.py-10 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.pt-1 { padding-top: 0.25rem; }
+.pt-2 { padding-top: 0.5rem; }
+.pt-3 { padding-top: 0.75rem; }
+.pb-2 { padding-bottom: 0.5rem; }
+.pb-3 { padding-bottom: 0.75rem; }
+.pb-20 { padding-bottom: 5rem; }
+.text-xs { font-size: 0.75rem; line-height: 1.4; }
+.text-sm { font-size: 0.875rem; line-height: 1.45; }
+.text-base { font-size: 1rem; line-height: 1.45; }
+.text-lg { font-size: 1.125rem; line-height: 1.35; }
+.text-xl { font-size: 1.25rem; line-height: 1.3; }
+.text-2xl { font-size: 1.5rem; line-height: 1.2; }
+.font-normal { font-weight: 400; }
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+.font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.tracking-tight { letter-spacing: -0.02em; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.whitespace-nowrap { white-space: nowrap; }
+.rounded-lg { border-radius: 0.5rem; }
+.rounded-xl { border-radius: 0.75rem; }
+.rounded-full { border-radius: 9999px; }
+.overflow-hidden { overflow: hidden; }
+.overflow-x-auto { overflow-x: auto; }
+.overflow-y-auto { overflow-y: auto; }
+.sticky { position: sticky; }
+.fixed { position: fixed; }
+.inset-0 { inset: 0; }
+.top-0 { top: 0; }
+.bottom-0 { bottom: 0; }
+.left-0 { left: 0; }
+.right-0 { right: 0; }
+.z-30 { z-index: 30; }
+.z-40 { z-index: 40; }
+.border { border: 1px solid var(--border); }
+.border-b { border-bottom: 1px solid var(--border); }
+.border-t { border-top: 1px solid var(--border); }
+.border-r { border-right: 1px solid var(--border); }
+.border-\[var\(--card-border\)\] { border-color: var(--card-border); }
+.border-\[var\(--border\)\] { border-color: var(--border); }
+.divide-y > * + * { border-top: 1px solid var(--card-border); }
+.bg-\[var\(--background\)\] { background-color: var(--background); }
+.bg-\[var\(--card\)\] { background-color: var(--card); }
+.bg-\[var\(--sidebar\)\] { background-color: var(--sidebar); }
+.bg-\[var\(--content\)\] { background-color: var(--content); }
+.bg-\[var\(--primary\)\] { background-color: var(--primary); }
+.bg-\[var\(--secondary\)\] { background-color: var(--secondary); }
+.bg-black\/40 { background-color: rgba(0, 0, 0, 0.42); }
+.text-\[var\(--foreground\)\] { color: var(--foreground); }
+.text-\[var\(--muted-foreground\)\] { color: var(--muted-foreground); }
+.text-\[var\(--primary\)\] { color: var(--primary); }
+.text-\[var\(--primary-foreground\)\] { color: var(--primary-foreground); }
+.text-\[var\(--link\)\] { color: var(--link); }
+.text-\[var\(--success\)\] { color: var(--success); }
+.text-\[var\(--warning\)\] { color: var(--warning); }
+.text-\[var\(--error\)\] { color: var(--error); }
+.cursor-pointer { cursor: pointer; }
+.object-contain { object-fit: contain; }
+.hover\:underline:hover { text-decoration: underline; }
+.grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.col-span-2 { grid-column: span 2 / span 2; }
+@media (min-width: 640px) {
+  .sm\:block { display: block; }
+  .sm\:inline { display: inline; }
+  .sm\:flex-row { flex-direction: row; }
+  .sm\:items-center { align-items: center; }
+  .sm\:items-start { align-items: flex-start; }
+  .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sm\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .sm\:col-span-1 { grid-column: span 1 / span 1; }
+  .sm\:col-span-2 { grid-column: span 2 / span 2; }
+  .sm\:text-lg { font-size: 1.125rem; }
+  .sm\:gap-4 { gap: 1rem; }
+}
+@media (min-width: 768px) {
+  .md\:inline { display: inline; }
+  .md\:flex-row { flex-direction: row; }
+  .md\:items-center { align-items: center; }
+  .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .md\:col-span-2 { grid-column: span 2 / span 2; }
+}
+@media (min-width: 1024px) {
+  .lg\:hidden { display: none; }
+  .lg\:p-6 { padding: 1.5rem; }
+  .lg\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .lg\:col-span-2 { grid-column: span 2 / span 2; }
+}
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--background);
+      color: var(--foreground);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .nav-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.55rem 0.75rem;
+      border-radius: 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-align: left;
+      background: transparent;
+      color: var(--muted-foreground);
+      border: none;
+      cursor: pointer;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+    .nav-item:hover { background: var(--secondary); color: var(--foreground); }
+    .nav-item.active { background: var(--primary); color: var(--primary-foreground); }
+    .nav-item.active svg { stroke: var(--primary-foreground); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      border-radius: 0.5rem;
+      font-weight: 500;
+      font-size: 0.875rem;
+      padding: 0.5rem 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 140ms ease, background-color 140ms ease, transform 80ms ease;
+      white-space: nowrap;
+      border: 1px solid transparent;
+      font-family: inherit;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--primary); color: var(--primary-foreground); }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-secondary { background: var(--secondary); color: var(--secondary-foreground); border-color: var(--border); }
+    .btn-secondary:hover { background: var(--content); }
+    .btn-ghost { background: transparent; color: var(--foreground); }
+    .btn-ghost:hover { background: var(--secondary); }
+    .btn-danger { background: transparent; color: var(--error); border-color: var(--border); }
+    .btn-danger:hover { background: var(--content); }
+    .btn-sm { padding: 0.36rem 0.68rem; font-size: 0.75rem; border-radius: 0.42rem; }
+    .field {
+      width: 100%;
+      background: var(--background);
+      color: var(--foreground);
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.875rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 140ms ease;
+    }
+    .field::placeholder { color: var(--placeholder); }
+    .field:focus { border-color: var(--primary); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 0.8rem;
+    }
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32rem;
+      padding: 0.18rem 0.55rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background: var(--content);
+      color: var(--foreground);
+      white-space: nowrap;
+    }
+    .status-dot { width: 0.45rem; height: 0.45rem; border-radius: 9999px; flex-shrink: 0; display: inline-block; }
+    .att-btn {
+      min-width: 2.15rem;
+      height: 2rem;
+      border-radius: 0.4rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--background);
+      color: var(--muted-foreground);
+      cursor: pointer;
+    }
+    .att-btn.selected-P { background: var(--success); color: var(--primary-foreground); border-color: transparent; }
+    .att-btn.selected-A { background: var(--error); color: var(--primary-foreground); border-color: transparent; }
+    .att-btn.selected-L { background: var(--warning); color: var(--primary-foreground); border-color: transparent; }
+    .att-btn.selected-T { background: var(--chart-1); color: var(--primary-foreground); border-color: transparent; }
+
+    .tab-bar {
+      display: flex;
+      gap: 0.35rem;
+      overflow-x: auto;
+      padding: 0.35rem;
+      border-radius: 0.65rem;
+      background: var(--content);
+      border: 1px solid var(--border);
+    }
+    .tab-pill {
+      flex: 1 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      padding: 0.45rem 0.85rem;
+      border-radius: 0.48rem;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--muted-foreground);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+    .tab-pill.active {
+      background: var(--primary);
+      color: var(--primary-foreground);
+    }
+
+    .monogram-frame {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 0.65rem;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .monogram-frame img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0, 0, 0, 0.48);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-panel {
+      background: var(--card);
+      color: var(--foreground);
+      border: 1px solid var(--border);
+      border-radius: 0.85rem;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .table-wrap { width: 100%; overflow-x: auto; }
+    table.data-table { width: 100%; border-collapse: collapse; text-align: left; }
+    table.data-table th {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted-foreground);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.7rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    table.data-table td {
+      padding: 0.72rem 0.85rem;
+      border-bottom: 1px solid var(--card-border);
+      vertical-align: middle;
+    }
+    table.data-table tbody tr:last-child td { border-bottom: none; }
+    table.data-table tbody tr:hover { background: var(--content); }
+
+    .toast-box {
+      position: fixed;
+      bottom: 1rem;
+      right: 1rem;
+      z-index: 80;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      pointer-events: none;
+    }
+    .toast-item {
+      background: var(--card);
+      color: var(--foreground);
+      border: 1px solid var(--border);
+      border-radius: 0.6rem;
+      padding: 0.6rem 0.95rem;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Mobile bottom nav for Parents/Teachers Viewer mode */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 35;
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 0.35rem 0.25rem;
+    }
+    .bottom-nav button {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.18rem;
+      padding: 0.35rem 0.25rem;
+      border: none;
+      background: transparent;
+      color: var(--muted-foreground);
+      font-size: 0.75rem;
+      font-weight: 500;
+      cursor: pointer;
+      border-radius: 0.5rem;
+      font-family: inherit;
+    }
+    .bottom-nav button.active {
+      color: var(--primary);
+      background: var(--secondary);
+    }
+    @media (min-width: 768px) {
+      .bottom-nav { display: none; }
+    }
+
+    /* Mobile sidebar drawer for Admin mode */
+    #sidebar-overlay { display: none; }
+    @media (max-width: 1023px) {
+      #sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        z-index: 45;
+        transform: translateX(-100%);
+        transition: transform 200ms ease;
+      }
+      #sidebar.open { transform: translateX(0); }
+      #sidebar-overlay.open { display: block; }
+    }
+
+    #print-area { display: none; }
+    @media print {
+      body > *:not(#print-area) { display: none !important; }
+      #print-area { display: block !important; padding: 14px; color: #111827 !important; background: #ffffff !important; }
+      #print-area * { color: #111827 !important; border-color: #d1d5db !important; }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] min-h-screen">
+  <div id="app-root"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-box"></div>
+  <div id="print-area"></div>
+
+  <script>
+    (() => {
+      const APP_MODE = "viewer"; // 'preview' | 'viewer' | 'admin'
+      const DEFAULT_FEED_URL = "./school-data.json";
+      const MONOGRAM = "data:image/webp;base64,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";
+      const STORAGE_KEY = 'mzsss_gk_state_v2';
+      const AUTH_KEY = 'mzsss_gk_admin_auth_v1';
+      const FEED_CACHE_KEY = 'mzsss_gk_viewer_cache_v1';
+      const SESSION_KEY = 'mzsss_gk_admin_session_v1';
+
+      const SCHOOL = {
+        name: 'MISALI ZAKRIYA SCIENCE SECONDARY SCHOOL GUJAR KHAN',
+        shortName: 'Misali Zakriya School',
+        motto: 'العلم نور · Al-Ilm Noor',
+        city: 'Gujar Khan, Rawalpindi',
+        phone: '0301-6957001',
+        whatsapp: '923016957001',
+        session: '2026–27'
+      };
+
+      const CLASSES = ['Grade 1', 'Grade 2', 'Grade 3', 'Grade 4', 'Grade 5', 'Grade 6', 'Grade 7', 'Grade 8', 'Grade 9', 'Grade 10'];
+      const SUBJECTS = ['English', 'Urdu', 'Mathematics', 'Science', 'Computer'];
+      const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+      const PERIODS = [
+        { num: 1, time: '08:00–08:40' },
+        { num: 2, time: '08:40–09:20' },
+        { num: 3, time: '09:20–10:00' },
+        { num: 4, time: '10:30–11:10' },
+        { num: 5, time: '11:10–11:50' },
+        { num: 6, time: '11:50–12:30' }
+      ];
+      const EXAM_TERMS = ['First Term', 'Mid Term', 'Final Term'];
+      const MONTHS = ['December 2026', 'November 2026', 'October 2026'];
+
+      // Compact pure-JS SHA-256 fallback (works in file:// Android WebView too!)
+      function sha256Fallback(ascii) {
+        function rrot(v, n) { return (v >>> n) | (v << (32 - n)); }
+        const mathPow = Math.pow, maxWord = mathPow(2, 32), lProp = 'length';
+        let i, j, result = '';
+        const words = [], asciiBitLength = ascii[lProp] * 8;
+        let hash = [], k = [], primeCounter = 0;
+        const isComposite = {};
+        for (let cand = 2; primeCounter < 64; cand++) {
+          if (!isComposite[cand]) {
+            for (i = 0; i < 313; i += cand) isComposite[i] = cand;
+            hash[primeCounter] = (mathPow(cand, .5) * maxWord) | 0;
+            k[primeCounter++] = (mathPow(cand, 1 / 3) * maxWord) | 0;
+          }
+        }
+        ascii += '\x80';
+        while (ascii[lProp] % 64 - 56) ascii += '\x00';
+        for (i = 0; i < ascii[lProp]; i++) {
+          j = ascii.charCodeAt(i);
+          words[i >> 2] |= j << ((3 - i) % 4) * 8;
+        }
+        words[words[lProp]] = (asciiBitLength / maxWord) | 0;
+        words[words[lProp]] = asciiBitLength;
+        for (j = 0; j < words[lProp];) {
+          const w = words.slice(j, j += 16), oldHash = hash.slice(0);
+          for (i = 0; i < 64; i++) {
+            const w15 = w[i - 15], w2 = w[i - 2];
+            const a = hash[0], e = hash[4];
+            const temp1 = hash[7] + (rrot(e, 6) ^ rrot(e, 11) ^ rrot(e, 25)) + ((e & hash[5]) ^ ((~e) & hash[6])) + k[i] +
+              (w[i] = (i < 16) ? w[i] : (w[i - 16] + (rrot(w15, 7) ^ rrot(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rrot(w2, 17) ^ rrot(w2, 19) ^ (w2 >>> 10))) | 0);
+            const temp2 = (rrot(a, 2) ^ rrot(a, 13) ^ rrot(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+            hash = [(temp1 + temp2) | 0].concat(hash);
+            hash[4] = (hash[4] + temp1) | 0;
+            hash.pop();
+          }
+          for (i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+        }
+        for (i = 0; i < 8; i++) {
+          for (j = 3; j + 1; j--) {
+            const b = (hash[i] >> (j * 8)) & 255;
+            result += ((b < 16) ? '0' : '') + b.toString(16);
+          }
+        }
+        return result;
+      }
+
+      async function hashSecret(text) {
+        const utf8 = unescape(encodeURIComponent(text));
+        if (window.crypto && window.crypto.subtle && window.isSecureContext) {
+          const buf = await window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+          return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+        }
+        return sha256Fallback(utf8);
+      }
+
+      function todayISO() {
+        const d = new Date();
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      }
+
+      function addDaysISO(base, delta) {
+        const d = new Date(base + 'T00:00:00');
+        d.setDate(d.getDate() + delta);
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      }
+
+      function shortDayLabel(iso) {
+        const d = new Date(iso + 'T00:00:00');
+        return d.toLocaleDateString('en-US', { weekday: 'short', day: 'numeric' });
+      }
+
+      function formatPKR(num) {
+        return 'PKR ' + Math.round(Number(num) || 0).toLocaleString('en-PK');
+      }
+
+      function escapeHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function uid(prefix) {
+        return `${prefix}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
+      }
+
+      function calcGrade(pct) {
+        if (pct >= 90) return 'A+';
+        if (pct >= 80) return 'A';
+        if (pct >= 70) return 'B';
+        if (pct >= 60) return 'C';
+        if (pct >= 50) return 'D';
+        return 'F';
+      }
+
+      function createSeedData() {
+        const today = todayISO();
+        const students = [
+          { id: 's1', rollNo: 'MZ-101', name: 'Ayesha Khan', className: 'Grade 10', gender: 'Female', guardian: 'Tariq Mahmood', phone: '0300-4521890', fee: 4500, admissionDate: '2024-03-10' },
+          { id: 's2', rollNo: 'MZ-102', name: 'Hamza Ali', className: 'Grade 10', gender: 'Male', guardian: 'Imran Ali', phone: '0321-7783412', fee: 4500, admissionDate: '2024-03-12' },
+          { id: 's3', rollNo: 'MZ-103', name: 'Fatima Noor', className: 'Grade 10', gender: 'Female', guardian: 'Muhammad Usman', phone: '0333-9182736', fee: 4500, admissionDate: '2024-03-14' },
+          { id: 's4', rollNo: 'MZ-104', name: 'Bilal Ahmed', className: 'Grade 10', gender: 'Male', guardian: 'Shahid Ahmed', phone: '0301-6642310', fee: 4500, admissionDate: '2024-03-15' },
+          { id: 's5', rollNo: 'MZ-201', name: 'Zainab Malik', className: 'Grade 9', gender: 'Female', guardian: 'Kamran Malik', phone: '0345-2218790', fee: 4200, admissionDate: '2024-04-02' },
+          { id: 's6', rollNo: 'MZ-202', name: 'Usman Farooq', className: 'Grade 9', gender: 'Male', guardian: 'Farooq Hassan', phone: '0302-9843120', fee: 4200, admissionDate: '2024-04-05' },
+          { id: 's7', rollNo: 'MZ-203', name: 'Hira Siddiqui', className: 'Grade 9', gender: 'Female', guardian: 'Salman Siddiqui', phone: '0312-5541098', fee: 4200, admissionDate: '2025-03-01' },
+          { id: 's8', rollNo: 'MZ-204', name: 'Saad Raza', className: 'Grade 9', gender: 'Male', guardian: 'Asif Raza', phone: '0300-8834219', fee: 4200, admissionDate: '2025-03-04' },
+          { id: 's9', rollNo: 'MZ-301', name: 'Maryam Javed', className: 'Grade 8', gender: 'Female', guardian: 'Javed Iqbal', phone: '0322-4109823', fee: 3800, admissionDate: '2025-03-08' },
+          { id: 's10', rollNo: 'MZ-302', name: 'Abdullah Qureshi', className: 'Grade 8', gender: 'Male', guardian: 'Naeem Qureshi', phone: '0334-7612094', fee: 3800, admissionDate: '2025-03-09' },
+          { id: 's11', rollNo: 'MZ-401', name: 'Hassan Shah', className: 'Grade 5', gender: 'Male', guardian: 'Faisal Shah', phone: '0300-1192837', fee: 3200, admissionDate: '2025-08-18' },
+          { id: 's12', rollNo: 'MZ-501', name: 'Inaya Batool', className: 'Grade 1', gender: 'Female', guardian: 'Ali Raza', phone: '0323-9081234', fee: 2800, admissionDate: '2026-03-06' }
+        ];
+
+        const teachers = [
+          { id: 't1', name: 'Mr. Waqas Ahmad', subject: 'Mathematics', className: 'Grade 10', phone: '0300-5123401', salary: 55000, status: 'Active' },
+          { id: 't2', name: 'Ms. Sadia Rehman', subject: 'English', className: 'Grade 9', phone: '0321-6234502', salary: 50000, status: 'Active' },
+          { id: 't3', name: 'Mr. Irfan Khalid', subject: 'Science', className: 'Grade 8', phone: '0333-7345603', salary: 48000, status: 'Active' },
+          { id: 't4', name: 'Ms. Bushra Zahid', subject: 'Urdu', className: 'Grade 5', phone: '0345-8456704', salary: 44000, status: 'Active' },
+          { id: 't5', name: 'Mr. Danish Qadir', subject: 'Computer', className: 'Grade 10', phone: '0312-9567805', salary: 52000, status: 'Active' }
+        ];
+
+        const attendance = {};
+        const pattern = ['P', 'P', 'P', 'P', 'P', 'P', 'P', 'P', 'A', 'P', 'L', 'T'];
+        for (let offset = -6; offset <= 0; offset++) {
+          const dt = addDaysISO(today, offset);
+          const dayRec = {};
+          students.forEach((s, idx) => {
+            dayRec[s.id] = offset === 0
+              ? (idx === 3 ? 'A' : idx === 7 ? 'L' : 'P')
+              : pattern[(idx + Math.abs(offset) * 3) % pattern.length];
+          });
+          attendance[dt] = dayRec;
+        }
+
+        const fees = { 'December 2026': {} };
+        students.forEach((s, idx) => {
+          if ([0, 1, 2, 4, 5, 8, 11].includes(idx)) {
+            fees['December 2026'][s.id] = { paidAmount: s.fee, status: 'Paid', method: idx % 2 === 0 ? 'Cash' : 'JazzCash', paidDate: addDaysISO(today, -((idx % 5) + 1)) };
+          } else if ([6].includes(idx)) {
+            fees['December 2026'][s.id] = { paidAmount: Math.round(s.fee / 2), status: 'Partial', method: 'EasyPaisa', paidDate: addDaysISO(today, -2) };
+          } else if ([3].includes(idx)) {
+            fees['December 2026'][s.id] = { paidAmount: 0, status: 'Overdue', method: '', paidDate: '' };
+          } else {
+            fees['December 2026'][s.id] = { paidAmount: 0, status: 'Pending', method: '', paidDate: '' };
+          }
+        });
+
+        const exams = {
+          'Mid Term': {
+            s1: { English: 92, Urdu: 88, Mathematics: 96, Science: 91, Computer: 95 },
+            s2: { English: 78, Urdu: 75, Mathematics: 84, Science: 80, Computer: 86 },
+            s3: { English: 89, Urdu: 91, Mathematics: 85, Science: 87, Computer: 88 },
+            s4: { English: 58, Urdu: 64, Mathematics: 52, Science: 60, Computer: 68 },
+            s5: { English: 86, Urdu: 82, Mathematics: 79, Science: 84, Computer: 90 },
+            s6: { English: 71, Urdu: 73, Mathematics: 76, Science: 69, Computer: 75 },
+            s7: { English: 94, Urdu: 90, Mathematics: 91, Science: 93, Computer: 89 },
+            s8: { English: 62, Urdu: 66, Mathematics: 59, Science: 64, Computer: 70 },
+            s9: { English: 81, Urdu: 84, Mathematics: 77, Science: 80, Computer: 82 },
+            s10: { English: 67, Urdu: 70, Mathematics: 65, Science: 71, Computer: 74 },
+            s11: { English: 74, Urdu: 78, Mathematics: 72, Science: 76, Computer: 80 },
+            s12: { English: 91, Urdu: 89, Mathematics: 90, Science: 94, Computer: 88 }
+          },
+          'First Term': {
+            s1: { English: 89, Urdu: 86, Mathematics: 92, Science: 88, Computer: 91 },
+            s2: { English: 74, Urdu: 71, Mathematics: 80, Science: 76, Computer: 82 }
+          },
+          'Final Term': {}
+        };
+
+        const timetable = {};
+        const defaultSlots = [
+          ['Mathematics', 'Mr. Waqas Ahmad'],
+          ['English', 'Ms. Sadia Rehman'],
+          ['Science', 'Mr. Irfan Khalid'],
+          ['Urdu', 'Ms. Bushra Zahid'],
+          ['Computer', 'Mr. Danish Qadir'],
+          ['Mathematics', 'Mr. Waqas Ahmad']
+        ];
+        ['Grade 10', 'Grade 9', 'Grade 8'].forEach((cls, cIdx) => {
+          timetable[cls] = {};
+          DAYS.forEach((day, dIdx) => {
+            timetable[cls][day] = {};
+            PERIODS.forEach((p, pIdx) => {
+              const [sub, teacher] = defaultSlots[(pIdx + dIdx + cIdx) % defaultSlots.length];
+              timetable[cls][day][p.num] = { subject: sub, teacher };
+            });
+          });
+        });
+
+        const notices = [
+          {
+            id: 'n1',
+            title: 'Winter Vacation Announcement',
+            audience: 'All',
+            priority: 'Important',
+            date: today,
+            pinned: true,
+            body: 'School will remain closed for winter holidays from 26 December 2026 to 4 January 2027. Classes will resume on Monday, 5 January 2027 at 08:30 AM. For queries contact office: 0301-6957001.'
+          },
+          {
+            id: 'n2',
+            title: 'Parent–Teacher Meeting (PTM)',
+            audience: 'Parents',
+            priority: 'Normal',
+            date: addDaysISO(today, -2),
+            pinned: true,
+            body: 'Mid Term result cards will be discussed during the PTM on Saturday, 10 January 2027 from 09:00 AM to 01:00 PM at the school campus in Gujar Khan.'
+          },
+          {
+            id: 'n3',
+            title: 'December Fee Reminder',
+            audience: 'Parents',
+            priority: 'Urgent',
+            date: addDaysISO(today, -3),
+            pinned: false,
+            body: 'Parents are kindly requested to submit December 2026 tuition dues at the school office. Thank you for your cooperation.'
+          },
+          {
+            id: 'n4',
+            title: 'Staff Meeting Notice',
+            audience: 'Teachers',
+            priority: 'Normal',
+            date: addDaysISO(today, -4),
+            pinned: false,
+            body: 'All teaching staff are requested to submit January syllabus plans before reopening day.'
+          }
+        ];
+
+        return {
+          settings: {
+            schoolName: SCHOOL.name,
+            tagline: SCHOOL.motto,
+            city: SCHOOL.city,
+            phone: SCHOOL.phone,
+            session: SCHOOL.session,
+            defaultFee: 4000,
+            officeHours: 'Mon–Sat, 08:00 AM – 01:30 PM',
+            liveFeedUrl: DEFAULT_FEED_URL,
+            lang: 'en'
+          },
+          students,
+          teachers,
+          attendance,
+          fees,
+          exams,
+          timetable,
+          notices
+        };
+      }
+
+      // Sanitized public feed (NO phone numbers of guardians, NO salaries, NO fees, NO admin auth!)
+      function buildPublicFeed(src) {
+        const results = {};
+        Object.entries(src.exams || {}).forEach(([term, map]) => {
+          results[term] = {};
+          Object.entries(map || {}).forEach(([sid, marks]) => {
+            const stu = (src.students || []).find(x => x.id === sid);
+            if (!stu) return;
+            const total = SUBJECTS.reduce((a, sub) => a + (Number(marks[sub]) || 0), 0);
+            const max = SUBJECTS.length * 100;
+            const pct = max ? Math.round((total / max) * 100) : 0;
+            results[term][stu.rollNo] = {
+              rollNo: stu.rollNo,
+              name: stu.name,
+              className: stu.className,
+              marks,
+              total,
+              max,
+              pct,
+              grade: calcGrade(pct)
+            };
+          });
+        });
+        return {
+          schemaVersion: 1,
+          updatedAt: new Date().toISOString(),
+          school: {
+            schoolName: src.settings.schoolName,
+            tagline: src.settings.tagline,
+            city: src.settings.city,
+            phone: src.settings.phone,
+            session: src.settings.session,
+            officeHours: src.settings.officeHours || 'Mon–Sat, 08:00 AM – 01:30 PM'
+          },
+          notices: src.notices || [],
+          timetable: src.timetable || {},
+          results
+        };
+      }
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && parsed.students && parsed.settings) {
+              if (!parsed.settings.liveFeedUrl && DEFAULT_FEED_URL) parsed.settings.liveFeedUrl = DEFAULT_FEED_URL;
+              return parsed;
+            }
+          }
+        } catch {}
+        return createSeedData();
+      }
+
+      function saveState() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+      }
+
+      function loadAdminAuth() {
+        try {
+          const raw = localStorage.getItem(AUTH_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch { return null; }
+      }
+
+      function saveAdminAuth(obj) {
+        localStorage.setItem(AUTH_KEY, JSON.stringify(obj));
+      }
+
+      function isAdminUnlocked() {
+        if (APP_MODE === 'viewer') return false;
+        return sessionStorage.getItem(SESSION_KEY) === '1';
+      }
+
+      function loadViewerCache() {
+        try {
+          const raw = localStorage.getItem(FEED_CACHE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch {}
+        return buildPublicFeed(state);
+      }
+
+      let state = loadState();
+      let viewerFeed = loadViewerCache();
+
+      const ui = {
+        activeRole: APP_MODE === 'admin' ? 'admin' : 'viewer', // 'viewer' | 'admin'
+        viewerTab: 'notices', // 'notices' | 'timetable' | 'results' | 'info'
+        viewerAudience: 'All',
+        viewerClass: 'Grade 10',
+        viewerTerm: 'Mid Term',
+        viewerRollSearch: '',
+        syncStatus: DEFAULT_FEED_URL ? 'syncing' : 'local',
+        lastSynced: viewerFeed.updatedAt || '',
+        page: 'overview',
+        studentSearch: '',
+        studentClass: 'All',
+        studentFeeFilter: 'All',
+        attClass: 'Grade 10',
+        attDate: todayISO(),
+        feeMonth: 'December 2026',
+        feeClass: 'All',
+        feeStatus: 'All',
+        examTerm: 'Mid Term',
+        examClass: 'Grade 10',
+        teacherTab: 'directory',
+        timetableClass: 'Grade 10',
+        noticeAudience: 'All'
+      };
+
+      async function fetchLiveFeed(silent = false) {
+        const url = (state.settings && state.settings.liveFeedUrl) || DEFAULT_FEED_URL;
+        if (!url) {
+          ui.syncStatus = 'local';
+          if (!silent) toast('Live Updates URL set nahi hai — local school data dikhaya ja raha hai.', 'warning');
+          render();
+          return;
+        }
+        ui.syncStatus = 'syncing';
+        render();
+        try {
+          const sep = url.includes('?') ? '&' : '?';
+          const res = await fetch(`${url}${sep}t=${Date.now()}`, { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          if (!data || (!data.notices && !data.school)) throw new Error('Invalid feed JSON');
+          viewerFeed = data;
+          ui.syncStatus = 'online';
+          ui.lastSynced = data.updatedAt || new Date().toISOString();
+          try { localStorage.setItem(FEED_CACHE_KEY, JSON.stringify(data)); } catch {}
+          if (!silent) toast('Latest school updates refreshed!');
+        } catch {
+          ui.syncStatus = 'offline';
+          if (!silent) toast('Internet se connect nahi ho saka — saved updates dikhaye ja rahe hain.', 'warning');
+        }
+        render();
+      }
+
+      function toast(message, kind = 'success') {
+        const root = document.getElementById('toast-root');
+        const dotColor = kind === 'error' ? 'var(--error)' : kind === 'warning' ? 'var(--warning)' : 'var(--success)';
+        const el = document.createElement('div');
+        el.className = 'toast-item';
+        el.innerHTML = `<span class="status-dot" style="background:${dotColor};"></span><span>${escapeHtml(message)}</span>`;
+        root.appendChild(el);
+        setTimeout(() => {
+          el.style.opacity = '0';
+          el.style.transition = 'opacity 180ms ease';
+          setTimeout(() => el.remove(), 200);
+        }, 2600);
+      }
+
+      function statusBadge(label, kind = '') {
+        const map = {
+          Paid: 'var(--success)', Active: 'var(--success)', Present: 'var(--success)', Online: 'var(--success)',
+          Partial: 'var(--warning)', Leave: 'var(--warning)', 'On Leave': 'var(--warning)', Important: 'var(--warning)', Warning: 'var(--warning)',
+          Pending: 'var(--chart-1)', Late: 'var(--chart-1)', Normal: 'var(--chart-1)', Local: 'var(--chart-1)',
+          Overdue: 'var(--error)', Absent: 'var(--error)', Urgent: 'var(--error)', Offline: 'var(--error)'
+        };
+        const color = map[kind || label] || 'var(--muted-foreground)';
+        return `<span class="status-chip"><span class="status-dot" style="background:${color};"></span>${escapeHtml(label)}</span>`;
+      }
+
+      function getFeeEntry(month, student) {
+        if (!state.fees[month]) state.fees[month] = {};
+        return state.fees[month][student.id] || { paidAmount: 0, status: 'Pending', method: '', paidDate: '' };
+      }
+
+      function getStudentAttendanceRate(studentId) {
+        let total = 0, pLike = 0;
+        Object.keys(state.attendance).forEach(d => {
+          const v = state.attendance[d]?.[studentId];
+          if (v) { total++; if (v === 'P' || v === 'T') pLike++; }
+        });
+        return total ? Math.round((pLike / total) * 100) : 0;
+      }
+
+      function getTodayAttendanceSummary() {
+        const rec = state.attendance[todayISO()] || {};
+        let p = 0, a = 0, l = 0, lt = 0, marked = 0;
+        state.students.forEach(s => {
+          const v = rec[s.id];
+          if (!v) return;
+          marked++;
+          if (v === 'P') p++; else if (v === 'A') a++; else if (v === 'L') l++; else if (v === 'T') lt++;
+        });
+        return { p, a, l, lt, marked, rate: marked ? Math.round(((p + lt) / marked) * 100) : 0 };
+      }
+
+      function getFeeSummary(month) {
+        let expected = 0, collected = 0, pending = 0, paidCount = 0, partialCount = 0, pendingCount = 0, overdueCount = 0;
+        state.students.forEach(s => {
+          const e = getFeeEntry(month, s);
+          const fee = Number(s.fee) || 0;
+          const paid = Math.min(fee, Math.max(0, Number(e.paidAmount) || 0));
+          expected += fee; collected += paid; pending += Math.max(0, fee - paid);
+          if (e.status === 'Paid') paidCount++;
+          else if (e.status === 'Partial') partialCount++;
+          else if (e.status === 'Overdue') overdueCount++;
+          else pendingCount++;
+        });
+        return { expected, collected, pending, paidCount, partialCount, pendingCount, overdueCount };
+      }
+
+      /* ==================== PARENT / TEACHER READ-ONLY VIEW ==================== */
+
+      function renderViewer() {
+        const info = viewerFeed.school || state.settings;
+        const syncBadge = ui.syncStatus === 'online'
+          ? statusBadge('Online', 'Online')
+          : ui.syncStatus === 'syncing'
+            ? statusBadge('Syncing...', 'Pending')
+            : ui.syncStatus === 'offline'
+              ? statusBadge('Cached', 'Warning')
+              : statusBadge('Read-Only', 'Local');
+
+        const previewBanner = APP_MODE === 'preview' ? `
+          <div style="background: var(--secondary); border-bottom: 1px solid var(--border); padding: 0.45rem 1rem;" class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span class="font-medium">Previewing: <strong>Parent / Teacher App (Read-Only)</strong></span>
+            <button type="button" class="btn btn-primary btn-sm" data-action="switch-to-admin">Switch to Admin Login →</button>
+          </div>
+        ` : '';
+
+        let contentHtml = '';
+        if (ui.viewerTab === 'notices') {
+          const list = [...(viewerFeed.notices || [])]
+            .filter(n => ui.viewerAudience === 'All' || n.audience === ui.viewerAudience || n.audience === 'All')
+            .sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0) || String(b.date).localeCompare(String(a.date)));
+
+          contentHtml = `
+            <div class="space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap gap-1.5">
+                  ${['All', 'Parents', 'Teachers', 'Students'].map(aud => `
+                    <button type="button" class="btn btn-sm ${ui.viewerAudience === aud ? 'btn-primary' : 'btn-secondary'}" data-action="viewer-aud" data-aud="${aud}">${aud}</button>
+                  `).join('')}
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" data-action="refresh-feed">↻ Refresh Updates</button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                ${list.map(n => `
+                  <article class="card p-4 flex flex-col justify-between gap-3">
+                    <div>
+                      <div class="flex items-start justify-between gap-2">
+                        <h3 class="font-semibold text-sm">${escapeHtml(n.title)}</h3>
+                        ${statusBadge(n.priority)}
+                      </div>
+                      <p class="mt-2 text-sm text-[var(--muted-foreground)]">${escapeHtml(n.body)}</p>
+                    </div>
+                    <div class="pt-2.5 border-t border-[var(--card-border)] flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+                      <span class="tabular-nums">${escapeHtml(n.date)} · For ${escapeHtml(n.audience)}</span>
+                      ${n.pinned ? `<span class="font-medium text-[var(--primary)]">Pinned</span>` : ''}
+                    </div>
+                  </article>
+                `).join('') || `<div class="card p-8 text-center text-sm text-[var(--muted-foreground)] md:col-span-2">No announcements available yet.</div>`}
+              </div>
+            </div>
+          `;
+        } else if (ui.viewerTab === 'timetable') {
+          const tt = (viewerFeed.timetable || {})[ui.viewerClass] || {};
+          contentHtml = `
+            <div class="space-y-4">
+              <div class="card p-4 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <label for="viewer-tt-class" class="text-xs font-medium text-[var(--muted-foreground)]">Select Class</label>
+                  <select id="viewer-tt-class" class="field w-auto">
+                    ${CLASSES.map(c => `<option value="${c}" ${ui.viewerClass === c ? 'selected' : ''}>${c}</option>`).join('')}
+                  </select>
+                </div>
+                <span class="text-xs text-[var(--muted-foreground)]">Read-only class schedule</span>
+              </div>
+              <div class="card overflow-hidden">
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr>
+                        <th>Period</th>
+                        ${DAYS.map(d => `<th>${d}</th>`).join('')}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      ${PERIODS.map(p => `
+                        <tr>
+                          <td class="whitespace-nowrap">
+                            <div class="font-medium text-xs">Period ${p.num}</div>
+                            <div class="text-xs text-[var(--muted-foreground)] tabular-nums">${p.time}</div>
+                          </td>
+                          ${DAYS.map(d => {
+                            const slot = tt[d]?.[p.num] || { subject: '—', teacher: '' };
+                            return `<td><div class="text-xs font-semibold">${escapeHtml(slot.subject)}</div><div class="text-xs text-[var(--muted-foreground)]">${escapeHtml(slot.teacher)}</div></td>`;
+                          }).join('')}
+                        </tr>
+                      `).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          `;
+        } else if (ui.viewerTab === 'results') {
+          const termResults = (viewerFeed.results || {})[ui.viewerTerm] || {};
+          const q = ui.viewerRollSearch.trim().toLowerCase();
+          const allItems = Object.values(termResults);
+          const matched = q
+            ? allItems.filter(r => r.rollNo.toLowerCase().includes(q) || r.name.toLowerCase().includes(q))
+            : [];
+
+          contentHtml = `
+            <div class="space-y-4">
+              <div class="card p-4 space-y-3">
+                <div>
+                  <h2 class="text-sm font-semibold">Check Exam Result</h2>
+                  <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Enter student Roll Number (e.g., <strong>MZ-101</strong>) to view result card.</p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2">
+                  <select id="viewer-term-select" class="field sm:w-auto w-full">
+                    ${EXAM_TERMS.map(term => `<option value="${term}" ${ui.viewerTerm === term ? 'selected' : ''}>${term}</option>`).join('')}
+                  </select>
+                  <input type="text" id="viewer-roll-input" class="field flex-1" placeholder="Enter Roll No (e.g. MZ-101) or Student Name..." value="${escapeHtml(ui.viewerRollSearch)}" />
+                </div>
+              </div>
+
+              ${q ? (matched.length ? matched.map(r => `
+                <div class="card p-4 space-y-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <div>
+                      <div class="font-semibold text-base">${escapeHtml(r.name)}</div>
+                      <div class="text-xs text-[var(--muted-foreground)]">${escapeHtml(r.rollNo)} · ${escapeHtml(r.className)} · ${escapeHtml(ui.viewerTerm)}</div>
+                    </div>
+                    ${statusBadge(`Grade ${r.grade}`, r.grade === 'F' ? 'Absent' : r.pct >= 80 ? 'Paid' : 'Pending')}
+                  </div>
+                  <div class="table-wrap">
+                    <table class="data-table">
+                      <thead><tr><th>Subject</th><th class="text-center">Max</th><th class="text-center">Obtained</th><th class="text-center">Grade</th></tr></thead>
+                      <tbody>
+                        ${SUBJECTS.map(sub => {
+                          const v = Number(r.marks?.[sub]) || 0;
+                          return `<tr><td>${sub}</td><td class="text-center tabular-nums">100</td><td class="text-center font-semibold tabular-nums">${r.marks?.[sub] ?? '—'}</td><td class="text-center">${r.marks?.[sub] != null ? calcGrade(v) : '—'}</td></tr>`;
+                        }).join('')}
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="pt-2 border-t border-[var(--card-border)] flex flex-wrap items-center justify-between gap-2 text-sm font-semibold tabular-nums">
+                    <span>Total: ${r.total} / ${r.max}</span>
+                    <span>Percentage: ${r.pct}%</span>
+                    <span>Result: ${r.grade === 'F' ? 'Needs Effort' : 'Pass'}</span>
+                  </div>
+                </div>
+              `).join('') : `<div class="card p-8 text-center text-sm text-[var(--muted-foreground)]">No result found for "${escapeHtml(ui.viewerRollSearch)}" in ${escapeHtml(ui.viewerTerm)}.</div>`)
+              : `<div class="card p-6 text-center text-sm text-[var(--muted-foreground)]">Enter a Roll Number above (for privacy, full class lists are kept private). Sample roll numbers: <strong class="font-mono">MZ-101</strong>, <strong class="font-mono">MZ-102</strong>, <strong class="font-mono">MZ-201</strong>.</div>`}
+            </div>
+          `;
+        } else {
+          contentHtml = `
+            <div class="max-w-2xl mx-auto space-y-4">
+              <div class="card p-5 text-center space-y-3">
+                <div class="monogram-frame mx-auto" style="width:96px; height:106px;">
+                  <img src="${MONOGRAM}" alt="Misali Zakriya School Monogram" />
+                </div>
+                <div>
+                  <h2 class="text-base font-bold leading-snug">${escapeHtml(info.schoolName)}</h2>
+                  <p class="text-sm font-medium text-[var(--primary)] mt-1">${escapeHtml(info.tagline || SCHOOL.motto)}</p>
+                  <p class="text-xs text-[var(--muted-foreground)] mt-1">${escapeHtml(info.city)} · Session ${escapeHtml(info.session)}</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-2 pt-2">
+                  <a href="tel:${escapeHtml(String(info.phone).replace(/[^0-9+]/g, ''))}" class="btn btn-primary btn-sm">Call ${escapeHtml(info.phone)}</a>
+                  <a href="https://wa.me/${SCHOOL.whatsapp}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">WhatsApp School</a>
+                  <button type="button" class="btn btn-secondary btn-sm" data-action="refresh-feed">↻ Check Updates</button>
+                </div>
+              </div>
+
+              <div class="card p-4 space-y-2.5 text-sm">
+                <div class="flex justify-between"><span class="text-[var(--muted-foreground)]">Phone</span><span class="font-medium tabular-nums">${escapeHtml(info.phone)}</span></div>
+                <div class="flex justify-between"><span class="text-[var(--muted-foreground)]">Campus</span><span class="font-medium">${escapeHtml(info.city)}</span></div>
+                <div class="flex justify-between"><span class="text-[var(--muted-foreground)]">Office Hours</span><span class="font-medium">${escapeHtml(info.officeHours || 'Mon–Sat, 08:00 AM – 01:30 PM')}</span></div>
+                <div class="flex justify-between"><span class="text-[var(--muted-foreground)]">Access Mode</span><span class="font-medium">Read-Only (Updates Only)</span></div>
+              </div>
+
+              <div class="card p-4 text-xs text-[var(--muted-foreground)] space-y-1">
+                <div class="font-semibold text-[var(--foreground)]">Official Parents &amp; Teachers Updates App</div>
+                <p>Yeh app sirf school ki taraf se jari ki gayi updates, timetable aur exam results dekhne ke liye hai. Record edit karne ka control sirf school administration ke paas hai.</p>
+                ${ui.lastSynced ? `<p class="tabular-nums pt-1">Last updated: ${escapeHtml(new Date(ui.lastSynced).toLocaleString('en-PK'))}</p>` : ''}
+              </div>
+            </div>
+          `;
+        }
+
+        document.getElementById('app-root').innerHTML = `
+          ${previewBanner}
+          <header class="sticky top-0 z-30 bg-[var(--card)] border-b border-[var(--border)]">
+            <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="monogram-frame w-10 h-10">
+                  <img src="${MONOGRAM}" alt="Monogram" />
+                </div>
+                <div class="min-w-0">
+                  <div class="font-bold text-sm truncate">${escapeHtml(SCHOOL.shortName)}</div>
+                  <div class="text-xs text-[var(--muted-foreground)] truncate">Gujar Khan · ${escapeHtml(info.phone)}</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                ${syncBadge}
+              </div>
+            </div>
+            <div class="max-w-4xl mx-auto px-4 pb-2.5 hidden sm:block">
+              <div class="tab-bar">
+                ${[
+                  ['notices', 'Notices & Updates'],
+                  ['timetable', 'Timetable'],
+                  ['results', 'Exam Results'],
+                  ['info', 'School Info']
+                ].map(([k, lbl]) => `
+                  <button type="button" class="tab-pill ${ui.viewerTab === k ? 'active' : ''}" data-action="viewer-tab" data-tab="${k}">${lbl}</button>
+                `).join('')}
+              </div>
+            </div>
+          </header>
+
+          <main class="max-w-4xl mx-auto p-4 pb-20">
+            ${contentHtml}
+          </main>
+
+          <nav class="bottom-nav" aria-label="App navigation">
+            ${[
+              ['notices', 'Updates', '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>'],
+              ['timetable', 'Timetable', '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>'],
+              ['results', 'Results', '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>'],
+              ['info', 'School', '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>']
+            ].map(([k, lbl, svg]) => `
+              <button type="button" class="${ui.viewerTab === k ? 'active' : ''}" data-action="viewer-tab" data-tab="${k}">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${svg}</svg>
+                <span>${lbl}</span>
+              </button>
+            `).join('')}
+          </nav>
+        `;
+      }
+
+      /* ==================== ADMIN LOGIN / FIRST-TIME SETUP ==================== */
+
+      function renderAdminGate() {
+        const auth = loadAdminAuth();
+        const isSetup = !auth;
+
+        document.getElementById('app-root').innerHTML = `
+          <div class="min-h-screen flex items-center justify-center p-4 bg-[var(--background)]">
+            <div class="card p-6 w-full max-w-md space-y-5">
+              <div class="text-center space-y-2">
+                <div class="monogram-frame mx-auto" style="width:84px; height:92px;">
+                  <img src="${MONOGRAM}" alt="Monogram" />
+                </div>
+                <h1 class="text-base font-bold leading-snug">${escapeHtml(state.settings.schoolName)}</h1>
+                <p class="text-xs text-[var(--muted-foreground)]">${isSetup ? 'First-Time Owner Setup — Create your private Admin username & password.' : 'Admin Login — Only school owner can edit records.'}</p>
+              </div>
+
+              <form id="${isSetup ? 'admin-setup-form' : 'admin-login-form'}" class="space-y-3.5">
+                <div>
+                  <label class="block text-xs font-medium text-[var(--muted-foreground)] mb-1">Admin Username</label>
+                  <input type="text" name="username" class="field" required placeholder="e.g., principal" value="${escapeHtml(auth?.username || '')}" autocomplete="username" />
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-[var(--muted-foreground)] mb-1">Password</label>
+                  <input type="password" name="password" class="field" required minlength="4" placeholder="${isSetup ? 'Create a strong password' : 'Enter your password'}" autocomplete="${isSetup ? 'new-password' : 'current-password'}" />
+                </div>
+                ${isSetup ? `
+                  <div>
+                    <label class="block text-xs font-medium text-[var(--muted-foreground)] mb-1">Confirm Password</label>
+                    <input type="password" name="confirmPassword" class="field" required minlength="4" placeholder="Re-enter password" autocomplete="new-password" />
+                  </div>
+                ` : ''}
+                <button type="submit" class="btn btn-primary w-full">${isSetup ? 'Create Admin Lock & Open App' : 'Unlock Admin Dashboard'}</button>
+              </form>
+
+              <div class="pt-2 border-t border-[var(--card-border)] flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+                <span>Stored hashed on your device</span>
+                ${APP_MODE === 'preview' ? `<button type="button" class="text-[var(--link)] hover:underline font-medium" style="background:none;border:none;cursor:pointer;" data-action="switch-to-viewer">← Back to Parent View</button>` : ''}
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      /* ==================== FULL ADMIN DASHBOARD ==================== */
+
+      const ADMIN_NAV = [
+        { id: 'overview', label: 'Overview', icon: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>' },
+        { id: 'students', label: 'Students', icon: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/>' },
+        { id: 'attendance', label: 'Attendance', icon: '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/>' },
+        { id: 'fees', label: 'Fees & Challans', icon: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>' },
+        { id: 'exams', label: 'Exams & Results', icon: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>' },
+        { id: 'teachers', label: 'Teachers & Timetable', icon: '<circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/>' },
+        { id: 'notices', label: 'Notices & Updates', icon: '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>' },
+        { id: 'publish', label: 'Publish & Sync', icon: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>' },
+        { id: 'settings', label: 'Settings & Security', icon: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4"/>' }
+      ];
+
+      function renderAdminDashboard() {
+        const titleObj = ADMIN_NAV.find(x => x.id === ui.page) || ADMIN_NAV[0];
+        let body = '';
+        if (ui.page === 'overview') body = viewOverview();
+        else if (ui.page === 'students') body = viewStudents();
+        else if (ui.page === 'attendance') body = viewAttendance();
+        else if (ui.page === 'fees') body = viewFees();
+        else if (ui.page === 'exams') body = viewExams();
+        else if (ui.page === 'teachers') body = viewTeachers();
+        else if (ui.page === 'notices') body = viewNotices();
+        else if (ui.page === 'publish') body = viewPublish();
+        else if (ui.page === 'settings') body = viewSettings();
+
+        document.getElementById('app-root').innerHTML = `
+          <div class="min-h-screen flex">
+            <div id="sidebar-overlay" class="fixed inset-0 z-40 bg-black/40 lg:hidden" data-action="close-sidebar"></div>
+            <aside id="sidebar" class="w-60 shrink-0 bg-[var(--sidebar)] border-r border-[var(--border)] flex flex-col">
+              <div class="px-4 py-3.5 border-b border-[var(--border)] flex items-center gap-2.5">
+                <div class="monogram-frame w-10 h-10">
+                  <img src="${MONOGRAM}" alt="Monogram" />
+                </div>
+                <div class="min-w-0">
+                  <div class="font-bold text-xs leading-tight truncate">${escapeHtml(SCHOOL.shortName)}</div>
+                  <div class="text-xs text-[var(--muted-foreground)] truncate">Admin · ${escapeHtml(state.settings.session)}</div>
+                </div>
+              </div>
+              <nav class="flex-1 p-3 space-y-1 overflow-y-auto">
+                ${ADMIN_NAV.map(item => `
+                  <button type="button" data-action="navigate" data-page="${item.id}" class="nav-item ${ui.page === item.id ? 'active' : ''}">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="shrink-0">${item.icon}</svg>
+                    <span class="truncate">${item.label}</span>
+                  </button>
+                `).join('')}
+              </nav>
+              <div class="p-3 border-t border-[var(--border)] space-y-2">
+                ${APP_MODE === 'preview' ? `<button type="button" class="btn btn-secondary btn-sm w-full" data-action="switch-to-viewer">View Parent App</button>` : ''}
+                <button type="button" class="btn btn-danger btn-sm w-full" data-action="admin-logout">Lock / Logout</button>
+              </div>
+            </aside>
+
+            <div class="flex-1 flex flex-col min-w-0">
+              <header class="sticky top-0 z-30 bg-[var(--background)] border-b border-[var(--border)] px-4 lg:px-6 py-3 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <button type="button" class="btn btn-secondary btn-sm lg:hidden" data-action="open-sidebar" aria-label="Menu">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+                  </button>
+                  <div class="min-w-0">
+                    <h1 class="text-base sm:text-lg font-semibold truncate">${escapeHtml(titleObj.label)}</h1>
+                    <p class="text-xs text-[var(--muted-foreground)] truncate hidden sm:block">${escapeHtml(state.settings.schoolName)} · ${escapeHtml(state.settings.phone)}</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                  ${statusBadge('Admin Owner', 'Online')}
+                </div>
+              </header>
+              <main class="flex-1 p-4 lg:p-6 w-full max-w-7xl mx-auto min-w-0">${body}</main>
+            </div>
+          </div>
+        `;
+      }
+
+      function viewOverview() {
+        const att = getTodayAttendanceSummary();
+        const feeSum = getFeeSummary(ui.feeMonth);
+        const feePct = feeSum.expected ? Math.round((feeSum.collected / feeSum.expected) * 100) : 0;
+        const recent = [...state.notices].sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0) || b.date.localeCompare(a.date)).slice(0, 3);
+        const today = todayISO();
+        const days = [];
+        for (let i = -6; i <= 0; i++) {
+          const iso = addDaysISO(today, i);
+          const rec = state.attendance[iso] || {};
+          let total = 0, pLike = 0;
+          state.students.forEach(s => { if (rec[s.id]) { total++; if (rec[s.id] === 'P' || rec[s.id] === 'T') pLike++; } });
+          days.push({ label: shortDayLabel(iso).split(' ')[0], pct: total ? Math.round((pLike / total) * 100) : 0 });
+        }
+        const bars = days.map((d, i) => {
+          const x = 44 + i * 74, bh = Math.max(4, Math.round((d.pct / 100) * 130)), y = 152 - bh;
+          return `<g><rect x="${x}" y="22" width="38" height="130" rx="6" fill="var(--content)"></rect><rect x="${x}" y="${y}" width="38" height="${bh}" rx="6" fill="${i === days.length - 1 ? 'var(--primary)' : 'var(--chart-1)'}"></rect><text x="${x + 19}" y="${Math.max(15, y - 6)}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--foreground)">${d.pct}%</text><text x="${x + 19}" y="174" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${d.label}</text></g>`;
+        }).join('');
+
+        return `
+          <div class="space-y-4">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+              <div class="card p-4"><div class="text-xs text-[var(--muted-foreground)]">Total Students</div><div class="text-2xl font-semibold tabular-nums mt-1">${state.students.length}</div></div>
+              <div class="card p-4"><div class="text-xs text-[var(--muted-foreground)]">Today's Attendance</div><div class="text-2xl font-semibold tabular-nums mt-1">${att.rate}%</div><div class="text-xs text-[var(--muted-foreground)] tabular-nums">${att.p}P · ${att.a}A · ${att.l}L</div></div>
+              <div class="card p-4"><div class="text-xs text-[var(--muted-foreground)]">Pending Fees</div><div class="text-2xl font-semibold tabular-nums mt-1">${formatPKR(feeSum.pending)}</div><div class="text-xs text-[var(--muted-foreground)]">${feePct}% collected</div></div>
+              <div class="card p-4"><div class="text-xs text-[var(--muted-foreground)]">Teachers</div><div class="text-2xl font-semibold tabular-nums mt-1">${state.teachers.length}</div><div class="text-xs text-[var(--muted-foreground)]">Gujar Khan</div></div>
+            </div>
+
+            <div class="card p-4 flex flex-wrap items-center justify-between gap-2">
+              <span class="text-sm font-semibold">Quick Actions</span>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" class="btn btn-primary btn-sm" data-action="open-student-modal">+ Add Student</button>
+                <button type="button" class="btn btn-secondary btn-sm" data-action="navigate" data-page="attendance">Mark Attendance</button>
+                <button type="button" class="btn btn-secondary btn-sm" data-action="open-notice-modal">+ Post Update</button>
+                <button type="button" class="btn btn-secondary btn-sm" data-action="navigate" data-page="publish">Publish Live Feed</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+              <div class="card p-4 lg:col-span-2 min-w-0">
+                <h2 class="text-sm font-semibold mb-3">7-Day Attendance Rate</h2>
+                <div class="table-wrap">
+                  <svg viewBox="0 0 568 188" class="w-full min-w-[420px] h-auto">
+                    <line x1="28" y1="22" x2="548" y2="22" stroke="var(--card-border)" stroke-dasharray="3 3"/>
+                    <line x1="28" y1="87" x2="548" y2="87" stroke="var(--card-border)" stroke-dasharray="3 3"/>
+                    <line x1="28" y1="152" x2="548" y2="152" stroke="var(--border)"/>
+                    <text x="22" y="26" text-anchor="end" font-size="12" fill="var(--muted-foreground)">100</text>
+                    <text x="22" y="91" text-anchor="end" font-size="12" fill="var(--muted-foreground)">50</text>
+                    <text x="22" y="156" text-anchor="end" font-size="12" fill="var(--muted-foreground)">0</text>
+                    ${bars}
+                  </svg>
+                </div>
+              </div>
+              <div class="card p-4 space-y-3">
+                <div class="flex items-center justify-between"><h2 class="text-sm font-semibold">Recent Updates</h2><button type="button" class="text-xs text-[var(--link)] hover:underline" style="background:none;border:none;cursor:pointer;" data-action="navigate" data-page="notices">Manage</button></div>
+                <div class="divide-y">
+                  ${recent.map(n => `<div class="py-2.5"><div class="font-medium text-sm">${escapeHtml(n.title)}</div><div class="text-xs text-[var(--muted-foreground)] mt-0.5 tabular-nums">${escapeHtml(n.date)} · ${escapeHtml(n.audience)}</div></div>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function viewStudents() {
+        const q = ui.studentSearch.trim().toLowerCase();
+        const filtered = state.students.filter(s => {
+          if (ui.studentClass !== 'All' && s.className !== ui.studentClass) return false;
+          if (ui.studentFeeFilter !== 'All' && getFeeEntry(ui.feeMonth, s).status !== ui.studentFeeFilter) return false;
+          if (q && !(`${s.name} ${s.rollNo} ${s.phone} ${s.guardian}`.toLowerCase().includes(q))) return false;
+          return true;
+        });
+        return `
+          <div class="space-y-4">
+            <div class="card p-4 flex flex-col sm:flex-row gap-3">
+              <input type="text" id="student-search-input" class="field flex-1" placeholder="Search name, roll no, or phone..." value="${escapeHtml(ui.studentSearch)}" />
+              <div class="flex flex-wrap gap-2">
+                <select id="student-class-filter" class="field w-auto"><option value="All">All Classes</option>${CLASSES.map(c => `<option value="${c}" ${ui.studentClass === c ? 'selected' : ''}>${c}</option>`).join('')}</select>
+                <button type="button" class="btn btn-primary btn-sm" data-action="open-student-modal">+ Add Student</button>
+              </div>
+            </div>
+            <div class="card overflow-hidden">
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Roll</th><th>Student</th><th>Class</th><th>Guardian</th><th>Att %</th><th>Fee</th><th class="text-right">Actions</th></tr></thead>
+                  <tbody>
+                    ${filtered.map(s => `
+                      <tr>
+                        <td class="font-mono text-xs tabular-nums">${escapeHtml(s.rollNo)}</td>
+                        <td class="font-medium">${escapeHtml(s.name)}</td>
+                        <td>${escapeHtml(s.className)}</td>
+                        <td><div>${escapeHtml(s.guardian)}</div><div class="text-xs text-[var(--muted-foreground)] tabular-nums">${escapeHtml(s.phone)}</div></td>
+                        <td class="tabular-nums">${getStudentAttendanceRate(s.id)}%</td>
+                        <td>${statusBadge(getFeeEntry(ui.feeMonth, s).status)}</td>
+                        <td class="text-right whitespace-nowrap">
+                          <button type="button" class="btn btn-ghost btn-sm" data-action="edit-student" data-id="${s.id}">Edit</button>
+                          <button type="button" class="btn btn-secondary btn-sm" data-action="print-id" data-id="${s.id}">ID Card</button>
+                          <button type="button" class="btn btn-danger btn-sm" data-action="delete-student" data-id="${s.id}">Del</button>
+                        </td>
+                      </tr>
+                    `).join('') || `<tr><td colspan="7" class="text-center py-10 text-sm text-[var(--muted-foreground)]">No students found.</td></tr>`}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function viewAttendance() {
+        const students = state.students.filter(s => s.className === ui.attClass);
+        const dayRec = state.attendance[ui.attDate] || {};
+        let p = 0, a = 0, l = 0, lt = 0;
+        students.forEach(s => { const v = dayRec[s.id] || 'P'; if (v === 'P') p++; else if (v === 'A') a++; else if (v === 'L') l++; else lt++; });
+        return `
+          <div class="space-y-4">
+            <div class="card p-4 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-2">
+                <select id="att-class-select" class="field w-auto">${CLASSES.map(c => `<option value="${c}" ${ui.attClass === c ? 'selected' : ''}>${c}</option>`).join('')}</select>
+                <input type="date" id="att-date-input" class="field w-auto tabular-nums" value="${escapeHtml(ui.attDate)}" />
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" class="btn btn-secondary btn-sm" data-action="mark-all-att" data-status="P">All Present</button>
+                <button type="button" class="btn btn-primary btn-sm" data-action="save-att">Save</button>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="card p-3.5"><div class="text-xs text-[var(--muted-foreground)]">Present</div><div class="text-xl font-semibold tabular-nums">${p}</div></div>
+              <div class="card p-3.5"><div class="text-xs text-[var(--muted-foreground)]">Absent</div><div class="text-xl font-semibold tabular-nums">${a}</div></div>
+              <div class="card p-3.5"><div class="text-xs text-[var(--muted-foreground)]">Leave</div><div class="text-xl font-semibold tabular-nums">${l}</div></div>
+              <div class="card p-3.5"><div class="text-xs text-[var(--muted-foreground)]">Late</div><div class="text-xl font-semibold tabular-nums">${lt}</div></div>
+            </div>
+            <div class="card overflow-hidden"><div class="table-wrap"><table class="data-table">
+              <thead><tr><th>Roll</th><th>Student</th><th class="text-right">Status (P / A / L / Lt)</th></tr></thead>
+              <tbody>
+                ${students.map(s => {
+                  const cur = dayRec[s.id] || 'P';
+                  return `<tr><td class="font-mono text-xs">${escapeHtml(s.rollNo)}</td><td class="font-medium">${escapeHtml(s.name)}</td><td class="text-right whitespace-nowrap">${[['P','P'],['A','A'],['L','L'],['T','Lt']].map(([c,lbl]) => `<button type="button" data-action="set-att" data-student="${s.id}" data-status="${c}" class="att-btn ${cur === c ? 'selected-' + c : ''}" style="margin-left:4px;">${lbl}</button>`).join('')}</td></tr>`;
+                }).join('') || `<tr><td colspan="3" class="text-center py-10 text-sm text-[var(--muted-foreground)]">No students in ${escapeHtml(ui.attClass)}.</td></tr>`}
+              </tbody>
+            </table></div></div>
+          </div>
+        `;
+      }
+
+      function viewFees() {
+        const feeSum = getFeeSummary(ui.feeMonth);
+        const filtered = state.students.filter(s => (ui.feeClass === 'All' || s.className === ui.feeClass) && (ui.feeStatus === 'All' || getFeeEntry(ui.feeMonth, s).status === ui.feeStatus));
+        return `
+          <div class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="card p-4"><div class="text-xs text-[var(--muted-foreground)]">Expected</div><div class="text-xl font-semibold tabular-nums mt-1">${formatPKR(feeSum.expected)}</div></div>
+              <div class="card p-4"><div class="text-xs text-[var(--muted-foreground)]">Collected</div><div class="text-xl font-semibold tabular-nums mt-1">${formatPKR(feeSum.collected)}</div></div>
+              <div class="card p-4"><div class="text-xs text-[var(--muted-foreground)]">Pending</div><div class="text-xl font-semibold tabular-nums mt-1">${formatPKR(feeSum.pending)}</div></div>
+            </div>
+            <div class="card p-4 flex flex-wrap gap-2">
+              <select id="fee-month-select" class="field w-auto">${MONTHS.map(m => `<option value="${m}" ${ui.feeMonth === m ? 'selected' : ''}>${m}</option>`).join('')}</select>
+              <select id="fee-class-select" class="field w-auto"><option value="All">All Classes</option>${CLASSES.map(c => `<option value="${c}" ${ui.feeClass === c ? 'selected' : ''}>${c}</option>`).join('')}</select>
+              <select id="fee-status-select" class="field w-auto"><option value="All">All Statuses</option>${['Paid','Partial','Pending','Overdue'].map(st => `<option value="${st}" ${ui.feeStatus === st ? 'selected' : ''}>${st}</option>`).join('')}</select>
+            </div>
+            <div class="card overflow-hidden"><div class="table-wrap"><table class="data-table">
+              <thead><tr><th>Roll</th><th>Student</th><th>Fee</th><th>Paid</th><th>Status</th><th class="text-right">Actions</th></tr></thead>
+              <tbody>
+                ${filtered.map(s => {
+                  const e = getFeeEntry(ui.feeMonth, s);
+                  return `<tr><td class="font-mono text-xs">${escapeHtml(s.rollNo)}</td><td><div class="font-medium">${escapeHtml(s.name)}</div><div class="text-xs text-[var(--muted-foreground)]">${escapeHtml(s.className)}</div></td><td class="tabular-nums">${formatPKR(s.fee)}</td><td class="tabular-nums">${formatPKR(e.paidAmount)}</td><td>${statusBadge(e.status)}</td><td class="text-right whitespace-nowrap"><button type="button" class="btn btn-primary btn-sm" data-action="open-fee-modal" data-id="${s.id}">Pay</button> <button type="button" class="btn btn-secondary btn-sm" data-action="print-challan" data-id="${s.id}">Challan</button></td></tr>`;
+                }).join('')}
+              </tbody>
+            </table></div></div>
+          </div>
+        `;
+      }
+
+      function viewExams() {
+        const termData = state.exams[ui.examTerm] || {};
+        const students = state.students.filter(s => s.className === ui.examClass);
+        return `
+          <div class="space-y-4">
+            <div class="card p-4 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-2">
+                <select id="exam-term-select" class="field w-auto">${EXAM_TERMS.map(t => `<option value="${t}" ${ui.examTerm === t ? 'selected' : ''}>${t}</option>`).join('')}</select>
+                <select id="exam-class-select" class="field w-auto">${CLASSES.map(c => `<option value="${c}" ${ui.examClass === c ? 'selected' : ''}>${c}</option>`).join('')}</select>
+              </div>
+              <span class="text-xs text-[var(--muted-foreground)]">Marks out of 100 · Auto-saves</span>
+            </div>
+            <div class="card overflow-hidden"><div class="table-wrap"><table class="data-table">
+              <thead><tr><th>Roll</th><th>Student</th>${SUBJECTS.map(sub => `<th>${sub.slice(0,4)}</th>`).join('')}<th>Total</th><th>Grade</th><th class="text-right">Print</th></tr></thead>
+              <tbody>
+                ${students.map(s => {
+                  const m = termData[s.id] || {};
+                  const tot = SUBJECTS.reduce((a, sub) => a + (Number(m[sub]) || 0), 0);
+                  const pct = Math.round((tot / (SUBJECTS.length * 100)) * 100);
+                  return `<tr><td class="font-mono text-xs">${escapeHtml(s.rollNo)}</td><td class="font-medium whitespace-nowrap">${escapeHtml(s.name)}</td>${SUBJECTS.map(sub => `<td><input type="number" min="0" max="100" class="field w-16 text-center tabular-nums py-1 px-1.5" data-exam-input="1" data-student="${s.id}" data-subject="${sub}" value="${escapeHtml(m[sub] ?? '')}" /></td>`).join('')}<td class="font-semibold tabular-nums">${tot}/${SUBJECTS.length * 100}</td><td>${statusBadge(calcGrade(pct), pct >= 80 ? 'Paid' : pct < 50 ? 'Absent' : 'Pending')}</td><td class="text-right"><button type="button" class="btn btn-secondary btn-sm" data-action="print-report" data-id="${s.id}">Report</button></td></tr>`;
+                }).join('') || `<tr><td colspan="${SUBJECTS.length + 5}" class="text-center py-10 text-sm text-[var(--muted-foreground)]">No students in ${escapeHtml(ui.examClass)}.</td></tr>`}
+              </tbody>
+            </table></div></div>
+          </div>
+        `;
+      }
+
+      function viewTeachers() {
+        if (ui.teacherTab === 'timetable') {
+          const tt = state.timetable[ui.timetableClass] || {};
+          return `
+            <div class="space-y-4">
+              <div class="flex flex-wrap gap-2">
+                <button type="button" class="btn btn-secondary btn-sm" data-action="set-teacher-tab" data-tab="directory">Teachers</button>
+                <button type="button" class="btn btn-primary btn-sm" data-action="set-teacher-tab" data-tab="timetable">Timetable</button>
+              </div>
+              <div class="card p-4 flex flex-wrap items-center justify-between gap-2">
+                <select id="tt-class-select" class="field w-auto">${CLASSES.map(c => `<option value="${c}" ${ui.timetableClass === c ? 'selected' : ''}>${c}</option>`).join('')}</select>
+                <span class="text-xs text-[var(--muted-foreground)]">Click any slot to edit</span>
+              </div>
+              <div class="card overflow-hidden"><div class="table-wrap"><table class="data-table">
+                <thead><tr><th>Period</th>${DAYS.map(d => `<th>${d}</th>`).join('')}</tr></thead>
+                <tbody>
+                  ${PERIODS.map(p => `<tr><td class="whitespace-nowrap"><div class="font-medium text-xs">P${p.num}</div><div class="text-xs text-[var(--muted-foreground)]">${p.time}</div></td>${DAYS.map(d => { const slot = tt[d]?.[p.num] || { subject: 'Free', teacher: '—' }; return `<td><button type="button" class="btn btn-secondary btn-sm w-full flex-col" style="align-items:flex-start;white-space:normal;" data-action="edit-slot" data-day="${d}" data-period="${p.num}"><strong>${escapeHtml(slot.subject)}</strong><span style="font-weight:400;opacity:0.75;">${escapeHtml(slot.teacher)}</span></button></td>`; }).join('')}</tr>`).join('')}
+                </tbody>
+              </table></div></div>
+            </div>
+          `;
+        }
+        return `
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex gap-2">
+                <button type="button" class="btn btn-primary btn-sm" data-action="set-teacher-tab" data-tab="directory">Teachers</button>
+                <button type="button" class="btn btn-secondary btn-sm" data-action="set-teacher-tab" data-tab="timetable">Timetable</button>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-action="open-teacher-modal">+ Add Teacher</button>
+            </div>
+            <div class="card overflow-hidden"><div class="table-wrap"><table class="data-table">
+              <thead><tr><th>Name / Subject</th><th>Class</th><th>Phone</th><th>Salary</th><th>Status</th><th class="text-right">Actions</th></tr></thead>
+              <tbody>
+                ${state.teachers.map(tc => `<tr><td><div class="font-medium">${escapeHtml(tc.name)}</div><div class="text-xs text-[var(--muted-foreground)]">${escapeHtml(tc.subject)}</div></td><td>${escapeHtml(tc.className)}</td><td class="tabular-nums">${escapeHtml(tc.phone)}</td><td class="tabular-nums">${formatPKR(tc.salary)}</td><td>${statusBadge(tc.status)}</td><td class="text-right whitespace-nowrap"><button type="button" class="btn btn-ghost btn-sm" data-action="edit-teacher" data-id="${tc.id}">Edit</button> <button type="button" class="btn btn-danger btn-sm" data-action="delete-teacher" data-id="${tc.id}">Del</button></td></tr>`).join('')}
+              </tbody>
+            </table></div></div>
+          </div>
+        `;
+      }
+
+      function viewNotices() {
+        const list = [...state.notices].filter(n => ui.noticeAudience === 'All' || n.audience === ui.noticeAudience || n.audience === 'All').sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0) || b.date.localeCompare(a.date));
+        return `
+          <div class="space-y-4">
+            <div class="card p-4 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-1.5">
+                ${['All','Parents','Teachers','Students'].map(a => `<button type="button" class="btn btn-sm ${ui.noticeAudience === a ? 'btn-primary' : 'btn-secondary'}" data-action="filter-notices" data-audience="${a}">${a}</button>`).join('')}
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-action="open-notice-modal">+ Publish Notice</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              ${list.map(n => `
+                <article class="card p-4 flex flex-col justify-between gap-3">
+                  <div>
+                    <div class="flex items-start justify-between gap-2"><h3 class="font-semibold text-sm">${escapeHtml(n.title)}</h3>${statusBadge(n.priority)}</div>
+                    <p class="mt-2 text-sm text-[var(--muted-foreground)]">${escapeHtml(n.body)}</p>
+                  </div>
+                  <div class="pt-2.5 border-t border-[var(--card-border)] flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+                    <span class="tabular-nums">${escapeHtml(n.date)} · ${escapeHtml(n.audience)}${n.pinned ? ' · Pinned' : ''}</span>
+                    <div class="flex gap-1">
+                      <button type="button" class="btn btn-ghost btn-sm" data-action="toggle-pin" data-id="${n.id}">${n.pinned ? 'Unpin' : 'Pin'}</button>
+                      <button type="button" class="btn btn-danger btn-sm" data-action="delete-notice" data-id="${n.id}">Del</button>
+                    </div>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      function viewPublish() {
+        return `
+          <div class="max-w-2xl space-y-4">
+            <div class="card p-5 space-y-3">
+              <h2 class="text-sm font-semibold">Publish Live Updates for Parents &amp; Teachers APK</h2>
+              <p class="text-sm text-[var(--muted-foreground)]">
+                Naya notice, timetable ya exam result bhejne ke <strong>3 asaan steps</strong>:
+              </p>
+              <ol class="text-xs text-[var(--muted-foreground)] space-y-1.5" style="padding-left:1.25rem; margin:0;">
+                <li>Neeche <strong>Copy JSON</strong> button dabayein.</li>
+                <li><strong>Open GitHub Editor →</strong> par tap karein (aap ke apne GitHub account par <code>school-data.json</code> khulega).</li>
+                <li>Purana text hata kar naya paste karein aur <strong>Commit changes</strong> dabayein — ~30 sec mein har Parent/Teacher phone update ho jayega!</li>
+              </ol>
+              <div class="card p-3.5 text-xs bg-[var(--content)] space-y-1">
+                <div class="font-semibold">Privacy Protected Export:</div>
+                <div class="text-[var(--muted-foreground)]"><code>school-data.json</code> mein sirf <strong>school info, notices, timetable, aur exam results by Roll No</strong> shamil hotay hain. Guardian phone numbers, fees records, teacher salaries, aur aap ka Admin password is file mein <strong>nahi</strong> jatay!</div>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <button type="button" class="btn btn-primary" data-action="copy-public-feed">1. Copy JSON</button>
+                <a href="https://github.com/arsal020-maker/misali-zakriya-school/edit/main/school-data.json" target="_blank" rel="noopener" class="btn btn-secondary">2. Open GitHub Editor →</a>
+                <button type="button" class="btn btn-secondary" data-action="export-public-feed">Download school-data.json</button>
+              </div>
+            </div>
+
+            <form id="feed-url-form" class="card p-5 space-y-3">
+              <h2 class="text-sm font-semibold">Online Live Feed URL</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Parents APK is link se online updates leti hai:</p>
+              <input type="url" name="liveFeedUrl" class="field" placeholder="https://arsal020-maker.github.io/misali-zakriya-school/school-data.json" value="${escapeHtml(state.settings.liveFeedUrl || '')}" />
+              <div class="flex justify-between items-center flex-wrap gap-2">
+                <a href="https://arsal020-maker.github.io/misali-zakriya-school/" target="_blank" rel="noopener" class="text-xs text-[var(--link)] hover:underline">Open Live Web Portal →</a>
+                <button type="submit" class="btn btn-secondary btn-sm">Save Feed URL</button>
+              </div>
+            </form>
+          </div>
+        `;
+      }
+
+      function viewSettings() {
+        const s = state.settings;
+        const auth = loadAdminAuth();
+        return `
+          <div class="max-w-2xl space-y-4">
+            <form id="settings-form" class="card p-5 space-y-4">
+              <h2 class="text-sm font-semibold pb-2 border-b border-[var(--card-border)]">School Profile</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="sm:col-span-2"><label class="block text-xs text-[var(--muted-foreground)] mb-1">School Name</label><input type="text" name="schoolName" class="field" required value="${escapeHtml(s.schoolName)}" /></div>
+                <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Motto</label><input type="text" name="tagline" class="field" value="${escapeHtml(s.tagline)}" /></div>
+                <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Session</label><input type="text" name="session" class="field" value="${escapeHtml(s.session)}" /></div>
+                <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">City</label><input type="text" name="city" class="field" value="${escapeHtml(s.city)}" /></div>
+                <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Contact Phone</label><input type="text" name="phone" class="field tabular-nums" value="${escapeHtml(s.phone)}" /></div>
+                <div class="sm:col-span-2"><label class="block text-xs text-[var(--muted-foreground)] mb-1">Office Hours</label><input type="text" name="officeHours" class="field" value="${escapeHtml(s.officeHours || 'Mon–Sat, 08:00 AM – 01:30 PM')}" /></div>
+              </div>
+              <div class="flex justify-end"><button type="submit" class="btn btn-primary btn-sm">Save Profile</button></div>
+            </form>
+
+            <form id="change-pw-form" class="card p-5 space-y-3">
+              <h2 class="text-sm font-semibold pb-2 border-b border-[var(--card-border)]">Admin Security (${escapeHtml(auth?.username || 'Not set')})</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Current Password</label><input type="password" name="oldPw" class="field" required /></div>
+                <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">New Password</label><input type="password" name="newPw" class="field" required minlength="4" /></div>
+              </div>
+              <div class="flex justify-between items-center pt-1">
+                <button type="button" class="btn btn-danger btn-sm" data-action="admin-logout">Lock / Logout</button>
+                <button type="submit" class="btn btn-secondary btn-sm">Update Password</button>
+              </div>
+            </form>
+
+            <div class="card p-5 space-y-3">
+              <h2 class="text-sm font-semibold pb-2 border-b border-[var(--card-border)]">Full Backup</h2>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" class="btn btn-secondary btn-sm" data-action="export-backup">Download Full Backup (JSON)</button>
+                <label class="btn btn-secondary btn-sm cursor-pointer">Restore Backup<input type="file" id="import-backup-input" accept="application/json" class="hidden" /></label>
+                <button type="button" class="btn btn-danger btn-sm" data-action="reset-demo">Reset Demo Data</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      /* ==================== MODALS & PRINT ==================== */
+
+      function closeModal() { document.getElementById('modal-root').innerHTML = ''; }
+      function showModal(title, bodyHtml, maxWidth = 'max-w-lg') {
+        document.getElementById('modal-root').innerHTML = `
+          <div class="modal-backdrop" data-action="backdrop-close">
+            <div class="modal-panel ${maxWidth}" role="dialog" aria-modal="true">
+              <div class="px-5 py-3.5 border-b border-[var(--border)] flex items-center justify-between gap-2">
+                <h2 class="text-sm font-semibold">${escapeHtml(title)}</h2>
+                <button type="button" class="btn btn-ghost btn-sm" data-action="close-modal">✕</button>
+              </div>
+              <div class="p-5">${bodyHtml}</div>
+            </div>
+          </div>
+        `;
+      }
+
+      function openStudentModal(id = null) {
+        const s = id ? state.students.find(x => x.id === id) : null;
+        showModal(s ? 'Edit Student' : 'Add New Student', `
+          <form id="student-form" class="space-y-3">
+            <input type="hidden" name="id" value="${escapeHtml(s?.id || '')}" />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Full Name *</label><input name="name" class="field" required value="${escapeHtml(s?.name || '')}" /></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Roll No *</label><input name="rollNo" class="field font-mono" required value="${escapeHtml(s?.rollNo || ('MZ-' + (101 + state.students.length)))}" /></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Class</label><select name="className" class="field">${CLASSES.map(c => `<option value="${c}" ${(s?.className || 'Grade 10') === c ? 'selected' : ''}>${c}</option>`).join('')}</select></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Gender</label><select name="gender" class="field"><option value="Male" ${(s?.gender || 'Male') === 'Male' ? 'selected' : ''}>Male</option><option value="Female" ${s?.gender === 'Female' ? 'selected' : ''}>Female</option></select></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Guardian Name *</label><input name="guardian" class="field" required value="${escapeHtml(s?.guardian || '')}" /></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Phone *</label><input name="phone" class="field tabular-nums" required value="${escapeHtml(s?.phone || '')}" /></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Monthly Fee (PKR)</label><input type="number" name="fee" min="0" class="field tabular-nums" required value="${escapeHtml(s?.fee ?? 4000)}" /></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Admission Date</label><input type="date" name="admissionDate" class="field" value="${escapeHtml(s?.admissionDate || todayISO())}" /></div>
+            </div>
+            <div class="pt-2 flex justify-end gap-2"><button type="button" class="btn btn-secondary" data-action="close-modal">Cancel</button><button type="submit" class="btn btn-primary">Save</button></div>
+          </form>
+        `);
+      }
+
+      function openFeeModal(studentId) {
+        const s = state.students.find(x => x.id === studentId);
+        if (!s) return;
+        const e = getFeeEntry(ui.feeMonth, s);
+        showModal(`Collect Fee — ${s.name}`, `
+          <form id="fee-form" class="space-y-3">
+            <input type="hidden" name="studentId" value="${s.id}" />
+            <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Amount Paid (PKR, Max ${s.fee})</label><input type="number" name="paidAmount" min="0" max="${s.fee}" class="field tabular-nums" required value="${escapeHtml(e.paidAmount || s.fee)}" /></div>
+            <div class="grid grid-cols-2 gap-3">
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Method</label><select name="method" class="field">${['Cash','JazzCash','EasyPaisa','Bank Transfer'].map(m => `<option value="${m}">${m}</option>`).join('')}</select></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Date</label><input type="date" name="paidDate" class="field" value="${escapeHtml(e.paidDate || todayISO())}" /></div>
+            </div>
+            <div class="pt-2 flex justify-end gap-2"><button type="button" class="btn btn-secondary" data-action="close-modal">Cancel</button><button type="submit" class="btn btn-primary">Save Payment</button></div>
+          </form>
+        `);
+      }
+
+      function openTeacherModal(id = null) {
+        const tc = id ? state.teachers.find(x => x.id === id) : null;
+        showModal(tc ? 'Edit Teacher' : 'Add Teacher', `
+          <form id="teacher-form" class="space-y-3">
+            <input type="hidden" name="id" value="${escapeHtml(tc?.id || '')}" />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="sm:col-span-2"><label class="block text-xs text-[var(--muted-foreground)] mb-1">Full Name *</label><input name="name" class="field" required value="${escapeHtml(tc?.name || '')}" /></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Subject</label><select name="subject" class="field">${SUBJECTS.map(sub => `<option value="${sub}" ${(tc?.subject || 'Mathematics') === sub ? 'selected' : ''}>${sub}</option>`).join('')}</select></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Class</label><select name="className" class="field">${CLASSES.map(c => `<option value="${c}" ${(tc?.className || 'Grade 10') === c ? 'selected' : ''}>${c}</option>`).join('')}</select></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Phone</label><input name="phone" class="field" value="${escapeHtml(tc?.phone || '')}" /></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Salary (PKR)</label><input type="number" name="salary" class="field" value="${escapeHtml(tc?.salary ?? 45000)}" /></div>
+              <div class="sm:col-span-2"><label class="block text-xs text-[var(--muted-foreground)] mb-1">Status</label><select name="status" class="field"><option value="Active">Active</option><option value="On Leave" ${tc?.status === 'On Leave' ? 'selected' : ''}>On Leave</option></select></div>
+            </div>
+            <div class="pt-2 flex justify-end gap-2"><button type="button" class="btn btn-secondary" data-action="close-modal">Cancel</button><button type="submit" class="btn btn-primary">Save</button></div>
+          </form>
+        `);
+      }
+
+      function openSlotModal(day, period) {
+        const cur = state.timetable[ui.timetableClass]?.[day]?.[period] || { subject: 'Free', teacher: '—' };
+        showModal(`${ui.timetableClass} · ${day} · Period ${period}`, `
+          <form id="slot-form" class="space-y-3">
+            <input type="hidden" name="day" value="${escapeHtml(day)}" />
+            <input type="hidden" name="period" value="${escapeHtml(period)}" />
+            <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Subject</label><select name="subject" class="field">${[...SUBJECTS,'Islamiat','Pak Studies','Sports','Free'].map(sub => `<option value="${sub}" ${cur.subject === sub ? 'selected' : ''}>${sub}</option>`).join('')}</select></div>
+            <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Teacher</label><select name="teacher" class="field"><option value="—">—</option>${state.teachers.map(tc => `<option value="${escapeHtml(tc.name)}" ${cur.teacher === tc.name ? 'selected' : ''}>${escapeHtml(tc.name)}</option>`).join('')}</select></div>
+            <div class="pt-2 flex justify-end gap-2"><button type="button" class="btn btn-secondary" data-action="close-modal">Cancel</button><button type="submit" class="btn btn-primary">Save</button></div>
+          </form>
+        `, 'max-w-sm');
+      }
+
+      function openNoticeModal() {
+        showModal('Publish School Notice / Update', `
+          <form id="notice-form" class="space-y-3">
+            <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Title *</label><input name="title" class="field" required placeholder="e.g., Holiday Announcement" /></div>
+            <div class="grid grid-cols-2 gap-3">
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Audience</label><select name="audience" class="field"><option value="All">All</option><option value="Parents">Parents</option><option value="Teachers">Teachers</option><option value="Students">Students</option></select></div>
+              <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Priority</label><select name="priority" class="field"><option value="Normal">Normal</option><option value="Important">Important</option><option value="Urgent">Urgent</option></select></div>
+            </div>
+            <div><label class="block text-xs text-[var(--muted-foreground)] mb-1">Message *</label><textarea name="body" rows="4" class="field" required></textarea></div>
+            <label class="flex items-center gap-2 text-xs text-[var(--muted-foreground)]"><input type="checkbox" name="pinned" /> Pin to top</label>
+            <div class="pt-2 flex justify-end gap-2"><button type="button" class="btn btn-secondary" data-action="close-modal">Cancel</button><button type="submit" class="btn btn-primary">Publish</button></div>
+          </form>
+        `);
+      }
+
+      function previewAndPrint(title, html) {
+        document.getElementById('print-area').innerHTML = html;
+        showModal(title, `<div class="space-y-4"><div class="border border-[var(--border)] rounded-lg p-3 bg-[var(--background)]">${html}</div><div class="flex justify-end gap-2"><button type="button" class="btn btn-secondary" data-action="close-modal">Close</button><button type="button" class="btn btn-primary" data-action="do-print">Print / PDF</button></div></div>`, 'max-w-2xl');
+      }
+
+      function printHeaderHtml(docTitle) {
+        return `
+          <div style="display:flex; align-items:center; gap:12px; border-bottom:2px solid var(--border); padding-bottom:10px; margin-bottom:12px;">
+            <img src="${MONOGRAM}" alt="Monogram" style="width:52px; height:58px; object-fit:contain;" />
+            <div>
+              <div style="font-weight:700; font-size:14px;">${escapeHtml(state.settings.schoolName)}</div>
+              <div style="font-size:12px; opacity:0.8;">${escapeHtml(state.settings.city)} · Contact: ${escapeHtml(state.settings.phone)}</div>
+              <div style="font-size:12px; font-weight:600; margin-top:2px;">${escapeHtml(docTitle)}</div>
+            </div>
+          </div>
+        `;
+      }
+
+      function printFeeChallan(studentId) {
+        const s = state.students.find(x => x.id === studentId);
+        if (!s) return;
+        const e = getFeeEntry(ui.feeMonth, s);
+        const bal = Math.max(0, s.fee - (Number(e.paidAmount) || 0));
+        const copy = lbl => `<div style="border:1px solid var(--border); border-radius:8px; padding:12px; font-size:12px;">${printHeaderHtml(`Fee Challan — ${lbl}`)}<div style="display:grid; grid-template-columns:1fr 1fr; gap:4px 10px; margin-bottom:8px;"><div><strong>Student:</strong> ${escapeHtml(s.name)}</div><div><strong>Roll No:</strong> ${escapeHtml(s.rollNo)}</div><div><strong>Class:</strong> ${escapeHtml(s.className)}</div><div><strong>Month:</strong> ${escapeHtml(ui.feeMonth)}</div></div><div style="border-top:1px dashed var(--border); padding-top:6px; display:flex; justify-content:space-between;"><span>Monthly Fee</span><strong>${formatPKR(s.fee)}</strong></div><div style="display:flex; justify-content:space-between;"><span>Paid</span><span>${formatPKR(e.paidAmount)}</span></div><div style="display:flex; justify-content:space-between; font-weight:700; margin-top:4px;"><span>Balance Due</span><span>${formatPKR(bal)}</span></div></div>`;
+        previewAndPrint(`Fee Challan — ${s.name}`, `<div style="display:grid; gap:12px;">${copy('PARENT COPY')}${copy('SCHOOL COPY')}</div>`);
+      }
+
+      function printReportCard(studentId) {
+        const s = state.students.find(x => x.id === studentId);
+        if (!s) return;
+        const m = state.exams[ui.examTerm]?.[s.id] || {};
+        const tot = SUBJECTS.reduce((a, sub) => a + (Number(m[sub]) || 0), 0);
+        const max = SUBJECTS.length * 100;
+        const pct = Math.round((tot / max) * 100);
+        previewAndPrint(`Report Card — ${s.name}`, `<div style="border:1px solid var(--border); border-radius:8px; padding:14px; font-size:12px;">${printHeaderHtml(`${ui.examTerm} Result Card`)}<div style="display:grid; grid-template-columns:1fr 1fr; gap:4px 10px; margin-bottom:10px;"><div><strong>Name:</strong> ${escapeHtml(s.name)}</div><div><strong>Roll No:</strong> ${escapeHtml(s.rollNo)}</div><div><strong>Guardian:</strong> ${escapeHtml(s.guardian)}</div><div><strong>Class:</strong> ${escapeHtml(s.className)}</div></div><table style="width:100%; border-collapse:collapse; margin-bottom:10px;"><thead><tr style="border-bottom:1px solid var(--border);"><th style="text-align:left;padding:5px;">Subject</th><th style="padding:5px;">Max</th><th style="padding:5px;">Obt.</th><th style="padding:5px;">Grade</th></tr></thead><tbody>${SUBJECTS.map(sub => `<tr style="border-bottom:1px solid var(--card-border);"><td style="padding:5px;">${sub}</td><td style="text-align:center;padding:5px;">100</td><td style="text-align:center;padding:5px;font-weight:600;">${m[sub] ?? '—'}</td><td style="text-align:center;padding:5px;">${m[sub] != null ? calcGrade(m[sub]) : '—'}</td></tr>`).join('')}</tbody></table><div style="display:flex; justify-content:space-between; font-weight:700;"><span>Total: ${tot}/${max}</span><span>${pct}%</span><span>Grade: ${calcGrade(pct)}</span></div></div>`);
+      }
+
+      function printIdCard(studentId) {
+        const s = state.students.find(x => x.id === studentId);
+        if (!s) return;
+        previewAndPrint(`ID Card — ${s.name}`, `<div style="max-width:340px; margin:0 auto; border:2px solid var(--border); border-radius:10px; padding:16px; text-align:center; font-size:12px;"><img src="${MONOGRAM}" style="width:68px;height:75px;object-fit:contain;margin:0 auto 8px;" /><div style="font-weight:700;font-size:13px;">${escapeHtml(state.settings.schoolName)}</div><div style="opacity:0.75;margin-bottom:10px;">STUDENT ID CARD · ${escapeHtml(state.settings.session)}</div><div style="font-size:16px;font-weight:700;">${escapeHtml(s.name)}</div><div style="margin-bottom:10px;">${escapeHtml(s.className)} · Roll No: ${escapeHtml(s.rollNo)}</div><div style="text-align:left; border-top:1px solid var(--border); padding-top:8px; display:grid; gap:3px;"><div><strong>Guardian:</strong> ${escapeHtml(s.guardian)}</div><div><strong>Emergency:</strong> ${escapeHtml(s.phone)}</div><div><strong>School Contact:</strong> ${escapeHtml(state.settings.phone)}</div></div></div>`);
+      }
+
+      function downloadFile(content, filename, type) {
+        const blob = new Blob([content], { type });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = filename;
+        document.body.appendChild(a); a.click(); a.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      function render() {
+        if (APP_MODE === 'viewer') {
+          renderViewer();
+          return;
+        }
+        if (ui.activeRole === 'viewer' && APP_MODE === 'preview') {
+          renderViewer();
+          return;
+        }
+        if (!isAdminUnlocked()) {
+          renderAdminGate();
+          return;
+        }
+        renderAdminDashboard();
+      }
+
+      function setSidebarOpen(open) {
+        document.getElementById('sidebar')?.classList.toggle('open', open);
+        document.getElementById('sidebar-overlay')?.classList.toggle('open', open);
+      }
+
+      /* ==================== EVENTS ==================== */
+
+      document.addEventListener('click', e => {
+        const target = e.target.closest('[data-action]');
+        if (!target) return;
+        const action = target.getAttribute('data-action');
+        const id = target.getAttribute('data-id');
+
+        if (action === 'backdrop-close') { if (e.target === target) closeModal(); return; }
+        if (action === 'close-modal') { closeModal(); return; }
+        if (action === 'do-print') {
+          if (window.AndroidBridge && window.AndroidBridge.printPage) window.AndroidBridge.printPage(state.settings.schoolName);
+          else window.print();
+          return;
+        }
+        if (action === 'open-sidebar') { setSidebarOpen(true); return; }
+        if (action === 'close-sidebar') { setSidebarOpen(false); return; }
+
+        if (action === 'switch-to-admin') { ui.activeRole = 'admin'; render(); return; }
+        if (action === 'switch-to-viewer') { ui.activeRole = 'viewer'; viewerFeed = buildPublicFeed(state); render(); return; }
+        if (action === 'admin-logout') { sessionStorage.removeItem(SESSION_KEY); toast('Admin locked'); render(); return; }
+
+        if (action === 'viewer-tab') { ui.viewerTab = target.getAttribute('data-tab'); render(); window.scrollTo(0, 0); return; }
+        if (action === 'viewer-aud') { ui.viewerAudience = target.getAttribute('data-aud'); render(); return; }
+        if (action === 'refresh-feed') { fetchLiveFeed(false); return; }
+
+        if (action === 'navigate') { ui.page = target.getAttribute('data-page'); setSidebarOpen(false); render(); return; }
+        if (action === 'open-student-modal') { openStudentModal(); return; }
+        if (action === 'edit-student') { openStudentModal(id); return; }
+        if (action === 'delete-student') {
+          const s = state.students.find(x => x.id === id);
+          if (s && confirm(`Remove ${s.name}?`)) { state.students = state.students.filter(x => x.id !== id); saveState(); render(); toast('Student removed', 'warning'); }
+          return;
+        }
+        if (action === 'set-att') {
+          if (!state.attendance[ui.attDate]) state.attendance[ui.attDate] = {};
+          state.attendance[ui.attDate][target.getAttribute('data-student')] = target.getAttribute('data-status');
+          saveState(); render(); return;
+        }
+        if (action === 'mark-all-att') {
+          if (!state.attendance[ui.attDate]) state.attendance[ui.attDate] = {};
+          state.students.filter(s => s.className === ui.attClass).forEach(s => { state.attendance[ui.attDate][s.id] = target.getAttribute('data-status'); });
+          saveState(); render(); toast('All marked'); return;
+        }
+        if (action === 'save-att') { saveState(); toast('Attendance saved'); return; }
+        if (action === 'open-fee-modal') { openFeeModal(id); return; }
+        if (action === 'print-challan') { printFeeChallan(id); return; }
+        if (action === 'print-report') { printReportCard(id); return; }
+        if (action === 'print-id') { printIdCard(id); return; }
+        if (action === 'set-teacher-tab') { ui.teacherTab = target.getAttribute('data-tab'); render(); return; }
+        if (action === 'open-teacher-modal') { openTeacherModal(); return; }
+        if (action === 'edit-teacher') { openTeacherModal(id); return; }
+        if (action === 'delete-teacher') {
+          if (confirm('Delete teacher?')) { state.teachers = state.teachers.filter(x => x.id !== id); saveState(); render(); toast('Teacher removed', 'warning'); }
+          return;
+        }
+        if (action === 'edit-slot') { openSlotModal(target.getAttribute('data-day'), target.getAttribute('data-period')); return; }
+        if (action === 'open-notice-modal') { openNoticeModal(); return; }
+        if (action === 'filter-notices') { ui.noticeAudience = target.getAttribute('data-audience'); render(); return; }
+        if (action === 'toggle-pin') {
+          const n = state.notices.find(x => x.id === id);
+          if (n) { n.pinned = !n.pinned; saveState(); render(); }
+          return;
+        }
+        if (action === 'delete-notice') {
+          if (confirm('Delete notice?')) { state.notices = state.notices.filter(x => x.id !== id); saveState(); render(); }
+          return;
+        }
+        if (action === 'export-public-feed') {
+          const feed = buildPublicFeed(state);
+          downloadFile(JSON.stringify(feed, null, 2), 'school-data.json', 'application/json');
+          toast('Public school-data.json downloaded');
+          return;
+        }
+        if (action === 'copy-public-feed') {
+          const jsonStr = JSON.stringify(buildPublicFeed(state), null, 2);
+          navigator.clipboard?.writeText(jsonStr).then(() => toast('Public JSON copied')).catch(() => toast('Copy unavailable — use Download', 'warning'));
+          return;
+        }
+        if (action === 'export-backup') {
+          downloadFile(JSON.stringify(state, null, 2), `mzsss-backup-${todayISO()}.json`, 'application/json');
+          toast('Backup downloaded');
+          return;
+        }
+        if (action === 'reset-demo') {
+          if (confirm('Reset all data back to demo records?')) { state = createSeedData(); saveState(); viewerFeed = buildPublicFeed(state); render(); toast('Demo restored'); }
+        }
+      });
+
+      document.addEventListener('input', e => {
+        if (e.target.id === 'student-search-input') {
+          ui.studentSearch = e.target.value;
+          const pos = e.target.selectionStart;
+          render();
+          const el = document.getElementById('student-search-input');
+          if (el) { el.focus(); el.setSelectionRange(pos, pos); }
+        } else if (e.target.id === 'viewer-roll-input') {
+          ui.viewerRollSearch = e.target.value;
+          const pos = e.target.selectionStart;
+          render();
+          const el = document.getElementById('viewer-roll-input');
+          if (el) { el.focus(); el.setSelectionRange(pos, pos); }
+        } else if (e.target.matches('[data-exam-input]')) {
+          const sid = e.target.getAttribute('data-student');
+          const sub = e.target.getAttribute('data-subject');
+          const val = e.target.value === '' ? null : Math.max(0, Math.min(100, Number(e.target.value) || 0));
+          if (!state.exams[ui.examTerm]) state.exams[ui.examTerm] = {};
+          if (!state.exams[ui.examTerm][sid]) state.exams[ui.examTerm][sid] = {};
+          if (val === null) delete state.exams[ui.examTerm][sid][sub];
+          else state.exams[ui.examTerm][sid][sub] = val;
+          saveState();
+        }
+      });
+
+      document.addEventListener('change', e => {
+        const id = e.target.id;
+        if (id === 'viewer-tt-class') { ui.viewerClass = e.target.value; render(); }
+        else if (id === 'viewer-term-select') { ui.viewerTerm = e.target.value; render(); }
+        else if (id === 'student-class-filter') { ui.studentClass = e.target.value; render(); }
+        else if (id === 'att-class-select') { ui.attClass = e.target.value; render(); }
+        else if (id === 'att-date-input') { ui.attDate = e.target.value || todayISO(); render(); }
+        else if (id === 'fee-month-select') { ui.feeMonth = e.target.value; render(); }
+        else if (id === 'fee-class-select') { ui.feeClass = e.target.value; render(); }
+        else if (id === 'fee-status-select') { ui.feeStatus = e.target.value; render(); }
+        else if (id === 'exam-term-select') { ui.examTerm = e.target.value; render(); }
+        else if (id === 'exam-class-select') { ui.examClass = e.target.value; render(); }
+        else if (id === 'tt-class-select') { ui.timetableClass = e.target.value; render(); }
+        else if (e.target.matches('[data-exam-input]')) { render(); }
+        else if (id === 'import-backup-input') {
+          const file = e.target.files?.[0]; if (!file) return;
+          const r = new FileReader();
+          r.onload = () => {
+            try {
+              const parsed = JSON.parse(String(r.result));
+              if (!parsed.students || !parsed.settings) throw new Error();
+              state = parsed; saveState(); viewerFeed = buildPublicFeed(state); render(); toast('Backup restored');
+            } catch { toast('Invalid JSON file', 'error'); }
+          };
+          r.readAsText(file);
+        }
+      });
+
+      document.addEventListener('submit', async e => {
+        e.preventDefault();
+        const fd = new FormData(e.target);
+
+        if (e.target.id === 'admin-setup-form') {
+          const u = String(fd.get('username')).trim();
+          const p = String(fd.get('password'));
+          const cp = String(fd.get('confirmPassword'));
+          if (p !== cp) { toast('Passwords match nahi kar rahe', 'error'); return; }
+          const hash = await hashSecret(p);
+          saveAdminAuth({ username: u, hash });
+          sessionStorage.setItem(SESSION_KEY, '1');
+          toast('Admin account created securely');
+          render();
+          return;
+        }
+        if (e.target.id === 'admin-login-form') {
+          const u = String(fd.get('username')).trim();
+          const p = String(fd.get('password'));
+          const auth = loadAdminAuth();
+          const hash = await hashSecret(p);
+          if (auth && u.toLowerCase() === auth.username.toLowerCase() && hash === auth.hash) {
+            sessionStorage.setItem(SESSION_KEY, '1');
+            toast('Welcome back, Admin!');
+            render();
+          } else {
+            toast('Username ya password ghalat hai', 'error');
+          }
+          return;
+        }
+        if (e.target.id === 'change-pw-form') {
+          const oldPw = String(fd.get('oldPw'));
+          const newPw = String(fd.get('newPw'));
+          const auth = loadAdminAuth();
+          if (!auth || (await hashSecret(oldPw)) !== auth.hash) { toast('Current password ghalat hai', 'error'); return; }
+          saveAdminAuth({ username: auth.username, hash: await hashSecret(newPw) });
+          e.target.reset();
+          toast('Password updated');
+          return;
+        }
+        if (e.target.id === 'student-form') {
+          const id = fd.get('id');
+          const data = { rollNo: String(fd.get('rollNo')).trim(), name: String(fd.get('name')).trim(), className: String(fd.get('className')), gender: String(fd.get('gender')), guardian: String(fd.get('guardian')).trim(), phone: String(fd.get('phone')).trim(), fee: Math.max(0, Number(fd.get('fee')) || 0), admissionDate: String(fd.get('admissionDate') || todayISO()) };
+          if (id) { const idx = state.students.findIndex(x => x.id === id); if (idx >= 0) state.students[idx] = { ...state.students[idx], ...data }; toast('Student updated'); }
+          else { state.students.unshift({ id: uid('s'), ...data }); toast('Student added'); }
+          saveState(); closeModal(); render(); return;
+        }
+        if (e.target.id === 'fee-form') {
+          const sid = String(fd.get('studentId'));
+          const s = state.students.find(x => x.id === sid);
+          if (!s) return;
+          const paid = Math.max(0, Math.min(s.fee, Number(fd.get('paidAmount')) || 0));
+          if (!state.fees[ui.feeMonth]) state.fees[ui.feeMonth] = {};
+          state.fees[ui.feeMonth][sid] = { paidAmount: paid, status: paid >= s.fee ? 'Paid' : paid > 0 ? 'Partial' : 'Pending', method: String(fd.get('method')), paidDate: String(fd.get('paidDate') || todayISO()) };
+          saveState(); closeModal(); render(); toast('Payment saved'); return;
+        }
+        if (e.target.id === 'teacher-form') {
+          const id = fd.get('id');
+          const data = { name: String(fd.get('name')).trim(), subject: String(fd.get('subject')), className: String(fd.get('className')), phone: String(fd.get('phone')).trim(), salary: Math.max(0, Number(fd.get('salary')) || 0), status: String(fd.get('status')) };
+          if (id) { const idx = state.teachers.findIndex(x => x.id === id); if (idx >= 0) state.teachers[idx] = { ...state.teachers[idx], ...data }; toast('Teacher updated'); }
+          else { state.teachers.push({ id: uid('t'), ...data }); toast('Teacher added'); }
+          saveState(); closeModal(); render(); return;
+        }
+        if (e.target.id === 'slot-form') {
+          const d = String(fd.get('day')), p = String(fd.get('period'));
+          if (!state.timetable[ui.timetableClass]) state.timetable[ui.timetableClass] = {};
+          if (!state.timetable[ui.timetableClass][d]) state.timetable[ui.timetableClass][d] = {};
+          state.timetable[ui.timetableClass][d][p] = { subject: String(fd.get('subject')), teacher: String(fd.get('teacher')) };
+          saveState(); closeModal(); render(); toast('Timetable updated'); return;
+        }
+        if (e.target.id === 'notice-form') {
+          state.notices.unshift({ id: uid('n'), title: String(fd.get('title')).trim(), audience: String(fd.get('audience')), priority: String(fd.get('priority')), date: todayISO(), pinned: fd.get('pinned') === 'on', body: String(fd.get('body')).trim() });
+          saveState(); viewerFeed = buildPublicFeed(state); closeModal(); render(); toast('Notice published'); return;
+        }
+        if (e.target.id === 'feed-url-form') {
+          state.settings.liveFeedUrl = String(fd.get('liveFeedUrl')).trim();
+          saveState(); toast('Feed URL saved'); return;
+        }
+        if (e.target.id === 'settings-form') {
+          state.settings = { ...state.settings, schoolName: String(fd.get('schoolName')).trim(), tagline: String(fd.get('tagline')).trim(), session: String(fd.get('session')).trim(), city: String(fd.get('city')).trim(), phone: String(fd.get('phone')).trim(), officeHours: String(fd.get('officeHours')).trim() };
+          saveState(); viewerFeed = buildPublicFeed(state); render(); toast('School settings saved');
+        }
+      });
+
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') { closeModal(); setSidebarOpen(false); }
+      });
+      window.addEventListener('themechange', () => render());
+      
+      if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
+      render();
+      if ((APP_MODE === 'viewer' || ui.activeRole === 'viewer') && DEFAULT_FEED_URL) {
+        fetchLiveFeed(true);
+      }
+    })();
+  </script>
+</body>
+</html>
